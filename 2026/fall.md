@@ -297,6 +297,7 @@ Episode|Link
 3|[Link](https://ani.social/post/38003401)
 4|[Link](https://ani.social/post/38309895)
 9|[Link](https://ani.social/post/39772676)
+10|[Link](https://ani.social/post/40064242)
 {.dense}
 
 ## Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season • As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3
