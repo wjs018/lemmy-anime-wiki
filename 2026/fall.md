@@ -39,6 +39,7 @@ Episode|Link
 6|[Link](https://ani.social/post/39192858)
 7|[Link](https://ani.social/post/39481898)
 8|[Link](https://ani.social/post/39882354)
+9|[Link](https://ani.social/post/40053743)
 {.dense}
 
 ## Cyberpunk: Edgerunners 2
