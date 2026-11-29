@@ -475,6 +475,17 @@ Episode|Link
 3|[Link](https://ani.social/post/12605894)
 {.dense}
 
+## Tu Bian Yingxiong X • To Be Hero X
+
+Episode|Link
+:-:|:-:
+6|[Link](https://ani.social/post/13380399)
+7|[Link](https://ani.social/post/13726007)
+8|[Link](https://ani.social/post/14091793)
+9|[Link](https://ani.social/post/14463229)
+10|[Link](https://ani.social/post/14896915)
+{.dense}
+
 ## Uma Musume: Cinderella Gray • Umamusume: Cinderella Gray
 
 Episode|Link

@@ -167,6 +167,15 @@ Episode|Link
 5|[Link](https://ani.social/post/17835511)
 {.dense}
 
+## Guimi Zhi Zhu: Xiaochou Pian • Lord of Mysteries
+
+Episode|Link
+:-:|:-:
+3|[Link](https://ani.social/post/16304060)
+5|[Link](https://ani.social/post/17212750)
+6|[Link](https://ani.social/post/17328089)
+{.dense}
+
 ## Hikaru ga Shinda Natsu • The Summer Hikaru Died
 
 Episode|Link

@@ -54,6 +54,20 @@ Episode|Link
 2|[Link](https://ani.social/post/26063964)
 {.dense}
 
+## Fangkai Nage Nüwu • Release that Witch
+
+Episode|Link
+:-:|:-:
+1|[Link](https://ani.social/post/28454691)
+2|[Link](https://ani.social/post/28611351)
+3|[Link](https://ani.social/post/28929335)
+4|[Link](https://ani.social/post/29239432)
+5|[Link](https://ani.social/post/29555489)
+6|[Link](https://ani.social/post/29869307)
+7|[Link](https://ani.social/post/30185547)
+8|[Link](https://ani.social/post/30508872)
+{.dense}
+
 ## Fate/strange Fake
 
 Episode|Link

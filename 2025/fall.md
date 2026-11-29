@@ -269,6 +269,13 @@ Episode|Link
 4|[Link](https://ani.social/post/21883275)
 {.dense}
 
+## Mofa Gongzhu De Xiao Fannao • The Fated Magical Princess: Who Made Me a Princess
+
+Episode|Link
+:-:|:-:
+1|[Link](https://ani.social/post/20972218)
+{.dense}
+
 ## Mushoku no Eiyuu: Betsu ni Skill nanka Ira Nakattan Daga • Hero Without a Class: Who Even Needs Skills?!
 
 Episode|Link
