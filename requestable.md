@@ -159,6 +159,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 
 | Show Name | English Show Name | AniList Link | Airing Time (UTC) |
 | :-------- | :---------------- | :----------- | :---------------: |
+| Huo Wang | Huo Wang | https://anilist.co/anime/205907 | December 05 at 10:00 |
 | Zhen Hun Jie 5 | RAKSHASA STREET 5 | https://anilist.co/anime/202846 | December 11 at 03:00 |
 | Kusuriya no Hitorigoto: Bouhi no Hihou | The Apothecary Diaries: The Late Lady’s Treasure | https://anilist.co/anime/200929 | December 10 at 15:00 |
 | Wu Dong Qiankun 7 | Wu Dong Qiankun 7 | https://anilist.co/anime/206215 | December 06 at 02:00 |
