@@ -175,6 +175,7 @@ Episode|Link
 7|[Link](https://ani.social/post/39415006)
 8|[Link](https://ani.social/post/39690433)
 9|[Link](https://ani.social/post/39981962)
+10|[Link](https://ani.social/post/40275074)
 {.dense}
 
 ## Kyouran Reijou Nia Liston • Nia Liston: The Merciless Maiden
