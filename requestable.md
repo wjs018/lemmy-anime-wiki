@@ -114,7 +114,7 @@ These shows have had episodes air already, but no thread was created because the
 | Rilakkuma | Rilakkuma | https://anilist.co/anime/183231 | Episode 35 |
 | JoJo no Kimyou na Bouken: Steel Ball Run - 2nd and 3rd STAGE | STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE | https://anilist.co/anime/210482 | Episode 11 |
 | Sazae-san | Sazae-san | https://anilist.co/anime/2406 | Episode 2860 |
-| Crayon Shin-chan | Shin Chan | https://anilist.co/anime/966 | Episode 1363 |
+| Crayon Shin-chan | Shin Chan | https://anilist.co/anime/966 | Episode 1364 |
 | Shixiong A Shixiong Final | Shixiong A Shixiong Final | https://anilist.co/anime/220079 | Episode 26 |
 | Sirotan | Sirotan | https://anilist.co/anime/209709 | Episode 10 |
 | Tensei Goblin Dakedo Shitsumon Aru? | So What's Wrong with Getting Reborn as a Goblin? | https://anilist.co/anime/209219 | Episode 9 |
