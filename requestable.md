@@ -46,7 +46,7 @@ These shows have had episodes air already, but no thread was created because the
 | Battle Spirits [Re] Zekkai no Kuu | Battle Spirits [Re] Zekkai No Ku | https://anilist.co/anime/187990 | Episode 9 |
 | Doupo Cangqiong Movie: Shuang Di Zhi Zhan | Battle Through The Heavens: Battle Of The Two Emperors | https://anilist.co/anime/219986 | Episode 1 |
 | Guangyin Zhi Wai 2 | Beyond Time's Gaze 2 | https://anilist.co/anime/213356 | Episode 24 |
-| Black Clover 2nd Season | Black Clover Season 2 | https://anilist.co/anime/195604 | Episode 9 |
+| Black Clover 2nd Season | Black Clover Season 2 | https://anilist.co/anime/195604 | Episode 10 |
 | Ao no Hako Season 2 | Blue Box Season 2 | https://anilist.co/anime/189123 | Episode 8 |
 | Cardfight!! Vanguard Divinez Unmei Seisen-hen | CARDFIGHT!! VANGUARD Divinez: Parallactic Fate | https://anilist.co/anime/214536 | Episode 3 |
 | Chibi Godzilla no Gyakushuu Season 4 | Chibi Godzilla Raids Again Season 4 | https://anilist.co/anime/218008 | Episode 18 |
@@ -65,7 +65,6 @@ These shows have had episodes air already, but no thread was created because the
 | Hotaru no Yomeiri | Firefly Wedding | https://anilist.co/anime/205909 | Episode 9 |
 | Fool Night | Fool Night | https://anilist.co/anime/213457 | Episode 1 |
 | Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku | Full Clearing Another World under a Goddess with Zero Believers | https://anilist.co/anime/205896 | Episode 8 |
-| GROTESQQQUE | GROTESQQQUE | https://anilist.co/anime/178972 | Episode 1 |
 | Gekkan! Nanmono Anime | Gekkan! Nanmono Anime | https://anilist.co/anime/188753 | Episode 20 |
 | GelPiyo 2 | GelPiyo 2 | https://anilist.co/anime/217282 | Episode 7 |
 | Ghost Meets Gal! | Ghost Meets Gal! | https://anilist.co/anime/214703 | Episode 11 |
