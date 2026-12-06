@@ -53,7 +53,6 @@ These shows have had episodes air already, but no thread was created because the
 | Chitose-kun wa Ramune Bin no Naka Part 2 | Chitose Is in the Ramune Bottle 2nd Cour | https://anilist.co/anime/198727 | Episode 8 |
 | DARK MACHINE: The Animation | DARK MACHINE THE ANIMATION | https://anilist.co/anime/179876 | Episode 8 |
 | Juuou Mujin Dandivine | Dandivine | https://anilist.co/anime/213068 | Episode 9 |
-| Dawang Raoming 3 | Dawang Raoming 3 | https://anilist.co/anime/199353 | Episode 12 |
 | Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1222 |
 | Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 6 |
 | Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 944 |
@@ -87,6 +86,7 @@ These shows have had episodes air already, but no thread was created because the
 | Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru | Magical Explorer | https://anilist.co/anime/169581 | Episode 11 |
 | Mahou no Shimai LuluttoLilly Part 2 | Magical Sisters LuluttoLilly Part 2 | https://anilist.co/anime/209032 | Episode 9 |
 | Maomao no Hitorigoto 3rd Season | Maomao no Hitorigoto 3rd Season | https://anilist.co/anime/218532 | Episode 9 |
+| Dawang Raoming 3 | Master's Mercy 3 | https://anilist.co/anime/199353 | Episode 12 |
 | Mazenchu | Mazenchu | https://anilist.co/anime/217577 | Episode 10 |
 | Yozakura-san Chi no Daisakusen 2nd Season Part 2 | Mission: Yozakura Family Season 2 Part 2 | https://anilist.co/anime/213657 | Episode 8 |
 | Kanojo no Tomodachi | My Girlfriend's Friend | https://anilist.co/anime/211877 | Episode 9 |
