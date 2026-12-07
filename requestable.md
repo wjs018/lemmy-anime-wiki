@@ -147,7 +147,6 @@ These shows have had episodes air already, but no thread was created because the
 | Wu Dong Qiankun 7 | Wu Dong Qiankun 7 | https://anilist.co/anime/206215 | Episode 4 |
 | Wushen Zhuzai: Da Wei Pian | Wushen Zhuzai: Da Wei Pian | https://anilist.co/anime/155723 | Episode 434 |
 | Yuusanchi! from Yuuhachi | YU-SANCHi! from YU-HACHi | https://anilist.co/anime/214593 | Episode 19 |
-| Yani Neko Mini | Yani Neko Mini | https://anilist.co/anime/208105 | Episode 22 |
 | Yi Nian Yongheng 4 | Yi Nian Yongheng 4 | https://anilist.co/anime/199409 | Episode 22 |
 | Yuruyuru Zukan | Yuruyuru Zukan | https://anilist.co/anime/213298 | Episode 10 |
 | mofusand | mofusand | https://anilist.co/anime/204656 | Episode 48 |
