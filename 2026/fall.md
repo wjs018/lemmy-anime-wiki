@@ -349,6 +349,7 @@ Episode|Link
 5|[Link](https://ani.social/post/38996539)
 6|[Link](https://ani.social/post/39291246)
 7|[Link](https://ani.social/post/39572423)
+10|[Link](https://ani.social/post/40448129)
 {.dense}
 
 ## Yasei no Last Boss ga Arawareta! 2nd Season • A Wild Last Boss Appeared! Season 2
