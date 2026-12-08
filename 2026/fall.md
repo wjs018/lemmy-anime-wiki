@@ -137,6 +137,7 @@ Episode|Link
 8|[Link](https://ani.social/post/39404946)
 9|[Link](https://ani.social/post/39681101)
 10|[Link](https://ani.social/post/39971833)
+11|[Link](https://ani.social/post/40427167)
 {.dense}
 
 ## Kanata Kara • From Far Away
