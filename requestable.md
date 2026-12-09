@@ -149,7 +149,7 @@ These shows have had episodes air already, but no thread was created because the
 | Yuusanchi! from Yuuhachi | YU-SANCHi! from YU-HACHi | https://anilist.co/anime/214593 | Episode 19 |
 | Yi Nian Yongheng 4 | Yi Nian Yongheng 4 | https://anilist.co/anime/199409 | Episode 22 |
 | Yuruyuru Zukan | Yuruyuru Zukan | https://anilist.co/anime/213298 | Episode 10 |
-| mofusand | mofusand | https://anilist.co/anime/204656 | Episode 48 |
+| mofusand | mofusand | https://anilist.co/anime/204656 | Episode 49 |
 {.dense}
 
 ## Upcoming Shows
