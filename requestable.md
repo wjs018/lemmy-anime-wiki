@@ -158,6 +158,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 
 | Show Name | English Show Name | AniList Link | Airing Time (UTC) |
 | :-------- | :---------------- | :----------- | :---------------: |
+| Datte Boku wa | Because I Am... | https://anilist.co/anime/220813 | December 09 at 13:02 |
 | Zhen Hun Jie 5 | RAKSHASA STREET 5 | https://anilist.co/anime/202846 | December 11 at 03:00 |
 | Kusuriya no Hitorigoto: Bouhi no Hihou | The Apothecary Diaries: The Late Lady’s Treasure | https://anilist.co/anime/200929 | December 10 at 16:00 |
 | Diyi Xulie 2 | The First Order 2 | https://anilist.co/anime/206283 | December 17 at 03:00 |
