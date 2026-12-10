@@ -93,6 +93,7 @@ Episode|Link
 8|[Link](https://ani.social/post/39647056)
 9|[Link](https://ani.social/post/39936950)
 10|[Link](https://ani.social/post/40229257)
+11|[Link](https://ani.social/post/40539991)
 {.dense}
 
 ## Fool Night
