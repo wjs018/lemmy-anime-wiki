@@ -58,7 +58,7 @@ These shows have had episodes air already, but no thread was created because the
 | DARK MACHINE: The Animation | DARK MACHINE THE ANIMATION | https://anilist.co/anime/179876 | Episode 9 |
 | Juuou Mujin Dandivine | Dandivine | https://anilist.co/anime/213068 | Episode 10 |
 | Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1222 |
-| Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 6 |
+| Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 7 |
 | Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 944 |
 | Dou Po Cangqiong: Nian Fan 4 | Dou Po Cangqiong: Nian Fan 4 | https://anilist.co/anime/196613 | Episode 61 |
 | Dragon Ball Super: Beerus | Dragon Ball Super: Beerus | https://anilist.co/anime/206814 | Episode 9 |
