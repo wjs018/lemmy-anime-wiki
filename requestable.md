@@ -137,6 +137,7 @@ These shows have had episodes air already, but no thread was created because the
 | Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen | The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match | https://anilist.co/anime/199068 | Episode 11 |
 | Marronnier Oukoku no Shichinin no Kishi | The Seven Knights of the Marronnier Kingdom | https://anilist.co/anime/212799 | Episode 10 |
 | Shuiro no Kamen | The Vermilion Mask | https://anilist.co/anime/195571 | Episode 9 |
+| Tirori Mix (2026) | Tirori Mix (2026) | https://anilist.co/anime/220855 | Episode 1 |
 | Tokyo Revengers: Santen Sensou-hen | Tokyo Revengers: War of the Three Titans Arc | https://anilist.co/anime/178083 | Episode 10 |
 | Umayuru: Full Gate! | Umayuru: Full Gate! | https://anilist.co/anime/215835 | Episode 11 |
 | Oji-san wa Kawaii Mono ga Osuki. | Uncle's Obsession with Cute Things | https://anilist.co/anime/202079 | Episode 10 |
@@ -162,5 +163,4 @@ These shows have episodes scheduled to air in the near future but are not alread
 | :-------- | :---------------- | :----------- | :---------------: |
 | Zhen Hun Jie 5 | RAKSHASA STREET 5 | https://anilist.co/anime/202846 | December 11 at 03:00 |
 | Diyi Xulie 2 | The First Order 2 | https://anilist.co/anime/206283 | December 17 at 03:00 |
-| Tirori Mix (2026) | Tirori Mix (2026) | https://anilist.co/anime/220855 | December 11 at 02:00 |
 {.dense}
