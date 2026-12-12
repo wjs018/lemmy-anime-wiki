@@ -373,5 +373,6 @@ Episode|Link
 9|[Link](https://ani.social/post/39728329)
 10|[Link](https://ani.social/post/40021678)
 11|[Link](https://ani.social/post/40316082)
+12|[Link](https://ani.social/post/40640370)
 {.dense}
 
