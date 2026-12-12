@@ -59,7 +59,7 @@ These shows have had episodes air already, but no thread was created because the
 | Juuou Mujin Dandivine | Dandivine | https://anilist.co/anime/213068 | Episode 10 |
 | Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1222 |
 | Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 7 |
-| Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 944 |
+| Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 945 |
 | Dou Po Cangqiong: Nian Fan 4 | Dou Po Cangqiong: Nian Fan 4 | https://anilist.co/anime/196613 | Episode 61 |
 | Dragon Ball Super: Beerus | Dragon Ball Super: Beerus | https://anilist.co/anime/206814 | Episode 9 |
 | Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta | Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | https://anilist.co/anime/200455 | Episode 10 |
