@@ -113,7 +113,7 @@ These shows have had episodes air already, but no thread was created because the
 | Tensei Shitara Ken Deshita 2nd Season | Reincarnated as a Sword Season 2 | https://anilist.co/anime/159042 | Episode 11 |
 | Xian Ni | Renegade Immortal | https://anilist.co/anime/137653 | Episode 170 |
 | Rilakkuma | Rilakkuma | https://anilist.co/anime/183231 | Episode 36 |
-| Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita | Romelia War Chronicle | https://anilist.co/anime/180894 | Episode 8 |
+| Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita | Romelia War Chronicle | https://anilist.co/anime/180894 | Episode 11 |
 | Sazae-san | Sazae-san | https://anilist.co/anime/2406 | Episode 2861 |
 | Crayon Shin-chan | Shin Chan | https://anilist.co/anime/966 | Episode 1365 |
 | Shixiong A Shixiong Final | Shixiong A Shixiong Final | https://anilist.co/anime/220079 | Episode 26 |
