@@ -115,7 +115,7 @@ These shows have had episodes air already, but no thread was created because the
 | Xian Ni | Renegade Immortal | https://anilist.co/anime/137653 | Episode 170 |
 | Rilakkuma | Rilakkuma | https://anilist.co/anime/183231 | Episode 36 |
 | Sazae-san | Sazae-san | https://anilist.co/anime/2406 | Episode 2861 |
-| Crayon Shin-chan | Shin Chan | https://anilist.co/anime/966 | Episode 1364 |
+| Crayon Shin-chan | Shin Chan | https://anilist.co/anime/966 | Episode 1365 |
 | Shixiong A Shixiong Final | Shixiong A Shixiong Final | https://anilist.co/anime/220079 | Episode 26 |
 | Sirotan | Sirotan | https://anilist.co/anime/209709 | Episode 11 |
 | Tensei Goblin Dakedo Shitsumon Aru? | So What's Wrong with Getting Reborn as a Goblin? | https://anilist.co/anime/209219 | Episode 10 |
