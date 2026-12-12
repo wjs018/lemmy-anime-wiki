@@ -290,6 +290,7 @@ Episode|Link
 7|[Link](https://ani.social/post/39455764)
 8|[Link](https://ani.social/post/39733082)
 9|[Link](https://ani.social/post/40320574)
+10|[Link](https://ani.social/post/40645256)
 {.dense}
 
 ## Sekai Saikyou no Majo, Hajimemashita • The World's Strongest Witch
