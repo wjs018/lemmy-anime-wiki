@@ -149,6 +149,7 @@ Episode|Link
 8|[Link](https://ani.social/post/39829398)
 9|[Link](https://ani.social/post/40062721)
 10|[Link](https://ani.social/post/40358392)
+11|[Link](https://ani.social/post/40684870)
 {.dense}
 
 ## Koori no Jouheki 2nd Season • The Ramparts of Ice Season 2
