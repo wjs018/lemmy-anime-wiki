@@ -109,7 +109,7 @@ These shows have had episodes air already, but no thread was created because the
 | Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai | Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! | https://anilist.co/anime/186541 | Episode 11 |
 | Sora wa Akai Kawa no Hotori | Red River | https://anilist.co/anime/207809 | Episode 23 |
 | Tensei Shitara Ken Deshita 2nd Season | Reincarnated as a Sword Season 2 | https://anilist.co/anime/159042 | Episode 11 |
-| Xian Ni | Renegade Immortal | https://anilist.co/anime/137653 | Episode 170 |
+| Xian Ni | Renegade Immortal | https://anilist.co/anime/137653 | Episode 171 |
 | Rilakkuma | Rilakkuma | https://anilist.co/anime/183231 | Episode 36 |
 | Sazae-san | Sazae-san | https://anilist.co/anime/2406 | Episode 2862 |
 | Crayon Shin-chan | Shin Chan | https://anilist.co/anime/966 | Episode 1365 |
@@ -147,7 +147,7 @@ These shows have had episodes air already, but no thread was created because the
 | Kizu darake Seijo yori Houfuku wo Komete Season2 | With Vengeance, Sincerely, Your Broken Saintess Season 2 | https://anilist.co/anime/212144 | Episode 11 |
 | Wu Dong Qiankun 7 | Wu Dong Qiankun 7 | https://anilist.co/anime/206215 | Episode 5 |
 | Wushen Zhuzai: Da Wei Pian | Wushen Zhuzai: Da Wei Pian | https://anilist.co/anime/155723 | Episode 435 |
-| Yuusanchi! from Yuuhachi | YU-SANCHi! from YU-HACHi | https://anilist.co/anime/214593 | Episode 20 |
+| Yuusanchi! from Yuuhachi | YU-SANCHi! from YU-HACHi | https://anilist.co/anime/214593 | Episode 21 |
 | Yi Nian Yongheng 4 | Yi Nian Yongheng 4 | https://anilist.co/anime/199409 | Episode 23 |
 | Yuruyuru Zukan | Yuruyuru Zukan | https://anilist.co/anime/213298 | Episode 11 |
 | mofusand | mofusand | https://anilist.co/anime/204656 | Episode 49 |
