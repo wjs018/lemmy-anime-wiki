@@ -58,7 +58,6 @@ These shows have had episodes air already, but no thread was created because the
 | Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1223 |
 | Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 7 |
 | Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 945 |
-| Dou Po Cangqiong: Nian Fan 4 | Dou Po Cangqiong: Nian Fan 4 | https://anilist.co/anime/196613 | Episode 61 |
 | Dragon Ball Super: Beerus | Dragon Ball Super: Beerus | https://anilist.co/anime/206814 | Episode 10 |
 | Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta | Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | https://anilist.co/anime/200455 | Episode 11 |
 | Evergreen | Evergreen | https://anilist.co/anime/220237 | Episode 1 |
@@ -78,7 +77,7 @@ These shows have had episodes air already, but no thread was created because the
 | Huo Wang | Huo Wang | https://anilist.co/anime/205907 | Episode 4 |
 | Dark Summoner to Dekiteiru | I'm Dating a Dark Summoner | https://anilist.co/anime/208025 | Episode 11 |
 | JK Dark Summoner to Deki......Dei Nai!? | I’m Dating a Dark Summoner Omake Shorts | https://anilist.co/anime/218217 | Episode 11 |
-| Jueshi Zhan Hun 2 | Jueshi Zhan Hun 2 | https://anilist.co/anime/213188 | Episode 27 |
+| Jueshi Zhan Hun 2 | Jueshi Zhan Hun 2 | https://anilist.co/anime/213188 | Episode 28 |
 | Keroro Gunsou☆ | KERORO☆ | https://anilist.co/anime/216557 | Episode 11 |
 | Koupen-chan | Koupen-chan | https://anilist.co/anime/185646 | Episode 88 |
 | Odekake Kozame Season 2 | Little Shark's Day Out Season 2 | https://anilist.co/anime/204269 | Episode 36 |
