@@ -201,6 +201,7 @@ Episode|Link
 8|[Link](https://ani.social/post/39849836)
 9|[Link](https://ani.social/post/40144603)
 10|[Link](https://ani.social/post/40440263)
+11|[Link](https://ani.social/post/40772659)
 {.dense}
 
 ## Magic Knight Rayearth (2026)
