@@ -218,6 +218,7 @@ Episode|Link
 8|[Link](https://ani.social/post/39900043)
 9|[Link](https://ani.social/post/40193507)
 10|[Link](https://ani.social/post/40497020)
+11|[Link](https://ani.social/post/40823951)
 {.dense}
 
 ## Marronnier Oukoku no Shichinin no Kishi • The Seven Knights of the Marronnier Kingdom
