@@ -54,7 +54,7 @@ These shows have had episodes air already, but no thread was created because the
 | Chibi Godzilla no Gyakushuu Season 4 | Chibi Godzilla Raids Again Season 4 | https://anilist.co/anime/218008 | Episode 19 |
 | Chitose-kun wa Ramune Bin no Naka Part 2 | Chitose Is in the Ramune Bottle 2nd Cour | https://anilist.co/anime/198727 | Episode 10 |
 | DARK MACHINE: The Animation | DARK MACHINE THE ANIMATION | https://anilist.co/anime/179876 | Episode 10 |
-| Juuou Mujin Dandivine | Dandivine | https://anilist.co/anime/213068 | Episode 10 |
+| Juuou Mujin Dandivine | Dandivine | https://anilist.co/anime/213068 | Episode 11 |
 | Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1223 |
 | Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 7 |
 | Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 945 |
@@ -107,7 +107,7 @@ These shows have had episodes air already, but no thread was created because the
 | Tanuki to Kitsune (TV) | Raccoon Dog and Fox | https://anilist.co/anime/218011 | Episode 11 |
 | Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai | Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! | https://anilist.co/anime/186541 | Episode 11 |
 | Sora wa Akai Kawa no Hotori | Red River | https://anilist.co/anime/207809 | Episode 24 |
-| Tensei Shitara Ken Deshita 2nd Season | Reincarnated as a Sword Season 2 | https://anilist.co/anime/159042 | Episode 11 |
+| Tensei Shitara Ken Deshita 2nd Season | Reincarnated as a Sword Season 2 | https://anilist.co/anime/159042 | Episode 12 |
 | Xian Ni | Renegade Immortal | https://anilist.co/anime/137653 | Episode 171 |
 | Rilakkuma | Rilakkuma | https://anilist.co/anime/183231 | Episode 36 |
 | Sazae-san | Sazae-san | https://anilist.co/anime/2406 | Episode 2862 |
