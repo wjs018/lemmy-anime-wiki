@@ -159,4 +159,5 @@ These shows have episodes scheduled to air in the near future but are not alread
 
 | Show Name | English Show Name | AniList Link | Airing Time (UTC) |
 | :-------- | :---------------- | :----------- | :---------------: |
+| Spirit Circle | Spirit Circle | https://anilist.co/anime/219548 | December 27 at 09:00 |
 {.dense}
