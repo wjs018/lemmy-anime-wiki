@@ -96,6 +96,7 @@ Episode|Link
 9|[Link](https://ani.social/post/39936950)
 10|[Link](https://ani.social/post/40229257)
 11|[Link](https://ani.social/post/40539991)
+12|[Link](https://ani.social/post/40865110)
 {.dense}
 
 ## Fool Night
