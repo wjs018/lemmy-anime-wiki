@@ -55,7 +55,7 @@ These shows have had episodes air already, but no thread was created because the
 | Chitose-kun wa Ramune Bin no Naka Part 2 | Chitose Is in the Ramune Bottle 2nd Cour | https://anilist.co/anime/198727 | Episode 10 |
 | DARK MACHINE: The Animation | DARK MACHINE THE ANIMATION | https://anilist.co/anime/179876 | Episode 10 |
 | Juuou Mujin Dandivine | Dandivine | https://anilist.co/anime/213068 | Episode 11 |
-| Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1223 |
+| Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1224 |
 | Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 8 |
 | Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 946 |
 | Dragon Ball Super: Beerus | Dragon Ball Super: Beerus | https://anilist.co/anime/206814 | Episode 10 |
@@ -74,7 +74,7 @@ These shows have had episodes air already, but no thread was created because the
 | Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu. | Hello, I am a Witch and my Crush Wants me to Make a Love Potion! | https://anilist.co/anime/207191 | Episode 11 |
 | Holo no Graffiti | Holo no Graffiti | https://anilist.co/anime/118123 | Episode 396 |
 | Hotaru no Yomeiri: Choitashi | Hotaru no Yomeiri: Choitashi | https://anilist.co/anime/218938 | Episode 10 |
-| Huo Wang | Huo Wang | https://anilist.co/anime/205907 | Episode 4 |
+| Huo Wang | Huo Wang | https://anilist.co/anime/205907 | Episode 5 |
 | Dark Summoner to Dekiteiru | I'm Dating a Dark Summoner | https://anilist.co/anime/208025 | Episode 11 |
 | JK Dark Summoner to Deki......Dei Nai!? | I’m Dating a Dark Summoner Omake Shorts | https://anilist.co/anime/218217 | Episode 11 |
 | Jueshi Zhan Hun 2 | Jueshi Zhan Hun 2 | https://anilist.co/anime/213188 | Episode 28 |
