@@ -253,6 +253,7 @@ Episode|Link
 7|[Link](https://ani.social/post/39456674)
 10|[Link](https://ani.social/post/40363504)
 11|[Link](https://ani.social/post/40646648)
+12|[Link](https://ani.social/post/40960120)
 {.dense}
 
 ## Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita • Romelia War Chronicle
