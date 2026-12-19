@@ -269,6 +269,7 @@ Episode|Link
 9|[Link](https://ani.social/post/40040720)
 10|[Link](https://ani.social/post/40313474)
 11|[Link](https://ani.social/post/40653879)
+12|[Link](https://ani.social/post/40952589)
 {.dense}
 
 ## Sasaki to Pii-chan Season 2 • Sasaki and Peeps Season 2
