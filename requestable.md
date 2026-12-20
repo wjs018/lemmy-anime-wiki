@@ -133,7 +133,7 @@ These shows have had episodes air already, but no thread was created because the
 | Shuiro no Kamen | The Vermilion Mask | https://anilist.co/anime/195571 | Episode 11 |
 | Tirori Mix (2026) | Tirori Mix (2026) | https://anilist.co/anime/220855 | Episode 1 |
 | Tokyo Revengers: Santen Sensou-hen | Tokyo Revengers: War of the Three Titans Arc | https://anilist.co/anime/178083 | Episode 12 |
-| Umayuru: Full Gate! | Umayuru: Full Gate! | https://anilist.co/anime/215835 | Episode 11 |
+| Umayuru: Full Gate! | Umayuru: Full Gate! | https://anilist.co/anime/215835 | Episode 12 |
 | Oji-san wa Kawaii Mono ga Osuki. | Uncle's Obsession with Cute Things | https://anilist.co/anime/202079 | Episode 11 |
 | Vertex Force | Vertex Force | https://anilist.co/anime/209562 | Episode 12 |
 | Xue Zhong Han Dao Xíng | Warriors Brisk in Snow | https://anilist.co/anime/122510 | Episode 4 |
