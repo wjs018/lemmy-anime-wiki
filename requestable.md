@@ -156,5 +156,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Show Name | English Show Name | AniList Link | Airing Time (UTC) |
 | :-------- | :---------------- | :----------- | :---------------: |
 | Spirit Circle | Spirit Circle | https://anilist.co/anime/219548 | December 27 at 09:00 |
+| Xing Men | Star Gate | https://anilist.co/anime/168102 | December 31 at 02:00 |
 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend | https://anilist.co/anime/202503 | December 30 at 15:00 |
 {.dense}
