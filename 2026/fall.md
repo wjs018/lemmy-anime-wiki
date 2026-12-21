@@ -69,6 +69,7 @@ Episode|Link
 2|[Link](https://ani.social/post/38040156)
 3|[Link](https://ani.social/post/38348525)
 11|[Link](https://ani.social/post/40745127)
+12|[Link](https://ani.social/post/41040931)
 {.dense}
 
 ## Dragon Ball Super: Beerus
