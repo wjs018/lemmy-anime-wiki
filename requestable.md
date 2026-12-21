@@ -16,6 +16,7 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 | :-------- | :---------------- | :----------- | :--------------------: |
 | Akane-banashi 2nd Season | Akane-banashi Season 2 | https://anilist.co/anime/213360 |  |
 | Aoashi 2nd Season | Aoashi Season 2 | https://anilist.co/anime/191788 | [Link](https://ani.social/post/40989843) |
+| BanG Dream! MyGO!!!!! // Ave Mujica | BanG Dream! MyGO!!!!! // Ave Mujica | https://anilist.co/anime/189121 |  |
 | Bless | Bless | https://anilist.co/anime/208766 |  |
 | Kekkaishi no Ichirinka | Bride of the Barrier Master | https://anilist.co/anime/197619 |  |
 | CHERRY AND VIRGIN | CHERRY AND VIRGIN | https://anilist.co/anime/210309 |  |
@@ -26,15 +27,19 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 | Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu. | Hello, I am a Witch and my Crush Wants me to Make a Love Potion! | https://anilist.co/anime/207191 | [Link](https://ani.social/post/41040931) |
 | Hirayasumi | Hirayasumi | https://anilist.co/anime/196333 |  |
 | Historié | Historié | https://anilist.co/anime/205130 |  |
+| Love Live! Hasunosora Jogakuin School Idol Club | Love Live! Hasunosora Jogakuin School Idol Club | https://anilist.co/anime/210157 |  |
 | Magic Knight Rayearth (2026) | Magic Knight Rayearth (2026) | https://anilist.co/anime/178868 | [Link](https://ani.social/post/40823951) |
 | Kyouran Reijou Nia Liston | Nia Liston: The Merciless Maiden | https://anilist.co/anime/206949 | [Link](https://ani.social/post/40772659) |
 | Kakunaru Ue wa | Now That We Draw | https://anilist.co/anime/202564 |  |
+| Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru | REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF "ADVICES TO PROGRESS THROUGH THE DUNGEONS" | https://anilist.co/anime/209224 |  |
+| Akazukin, Tabi no Tochuu de Shitai to Deau. | Red Riding Hood: A Detective Story | https://anilist.co/anime/214969 |  |
 | SEKIRO: NO DEFEAT | SEKIRO: NO DEFEAT | https://anilist.co/anime/197620 |  |
 | Shishite Ikiru SSS-kyuu Hunter | SSS-Class Revival Hunter | https://anilist.co/anime/216624 |  |
 | Sasaki to Pii-chan Season 2 | Sasaki and Peeps Season 2 | https://anilist.co/anime/176314 | [Link](https://ani.social/post/40819944) |
 | Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season | Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 | https://anilist.co/anime/181951 |  |
 | Spirit Circle | Spirit Circle | https://anilist.co/anime/219548 |  |
 | THE ONE PIECE | THE ONE PIECE | https://anilist.co/anime/171630 |  |
+| Neko to Ryuu 2nd Season | The Cat and the Dragon Season 2 | https://anilist.co/anime/217011 |  |
 | The Fable 2nd Season | The Fable Season 2 | https://anilist.co/anime/210199 |  |
 | Ki ni Natteru Hito ga Otoko ja Nakatta | The Guy She Was Interested In Wasn't a Guy At All | https://anilist.co/anime/186822 |  |
 | Himekishi-sama no Himo | The Kept Man of the Princess Knight | https://anilist.co/anime/186741 |  |
