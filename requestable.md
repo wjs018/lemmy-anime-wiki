@@ -14,10 +14,15 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 
 | Show Name | English Show Name | AniList Link | Most Recent Discussion |
 | :-------- | :---------------- | :----------- | :--------------------: |
+| Akane-banashi 2nd Season | Akane-banashi Season 2 | https://anilist.co/anime/213360 |  |
 | Aoashi 2nd Season | Aoashi Season 2 | https://anilist.co/anime/191788 | [Link](https://ani.social/post/40989843) |
 | Bless | Bless | https://anilist.co/anime/208766 |  |
+| Kekkaishi no Ichirinka | Bride of the Barrier Master | https://anilist.co/anime/197619 |  |
+| CHERRY AND VIRGIN | CHERRY AND VIRGIN | https://anilist.co/anime/210309 |  |
 | Dengeki Daisy | Dengeki Daisy | https://anilist.co/anime/213052 |  |
 | Seitokai ni mo Ana wa Aru! | Even the Student Council Has Its Holes! | https://anilist.co/anime/191656 | [Link](https://ani.social/post/40958920) |
+| Giant Ojou-sama | Giant Ojosama | https://anilist.co/anime/187303 |  |
+| Golden Kamuy: Saishuushou - Bousou Ressha-hen | Golden Kamuy: Saishuushou - Bousou Ressha-hen | https://anilist.co/anime/210073 |  |
 | Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu. | Hello, I am a Witch and my Crush Wants me to Make a Love Potion! | https://anilist.co/anime/207191 | [Link](https://ani.social/post/41040931) |
 | Hirayasumi | Hirayasumi | https://anilist.co/anime/196333 |  |
 | Historié | Historié | https://anilist.co/anime/205130 |  |
@@ -25,13 +30,19 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 | Kyouran Reijou Nia Liston | Nia Liston: The Merciless Maiden | https://anilist.co/anime/206949 | [Link](https://ani.social/post/40772659) |
 | Kakunaru Ue wa | Now That We Draw | https://anilist.co/anime/202564 |  |
 | SEKIRO: NO DEFEAT | SEKIRO: NO DEFEAT | https://anilist.co/anime/197620 |  |
+| Shishite Ikiru SSS-kyuu Hunter | SSS-Class Revival Hunter | https://anilist.co/anime/216624 |  |
 | Sasaki to Pii-chan Season 2 | Sasaki and Peeps Season 2 | https://anilist.co/anime/176314 | [Link](https://ani.social/post/40819944) |
+| Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season | Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 | https://anilist.co/anime/181951 |  |
+| Spirit Circle | Spirit Circle | https://anilist.co/anime/219548 |  |
+| THE ONE PIECE | THE ONE PIECE | https://anilist.co/anime/171630 |  |
 | The Fable 2nd Season | The Fable Season 2 | https://anilist.co/anime/210199 |  |
 | Ki ni Natteru Hito ga Otoko ja Nakatta | The Guy She Was Interested In Wasn't a Guy At All | https://anilist.co/anime/186822 |  |
+| Himekishi-sama no Himo | The Kept Man of the Princess Knight | https://anilist.co/anime/186741 |  |
 | Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? | The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life | https://anilist.co/anime/207329 | [Link](https://ani.social/post/40778647) |
 | Koori no Jouheki 2nd Season | The Ramparts of Ice Season 2 | https://anilist.co/anime/213805 | [Link](https://ani.social/post/40869955) |
 | Sekai Saikyou no Majo, Hajimemashita | The World's Strongest Witch | https://anilist.co/anime/211778 | [Link](https://ani.social/post/40819942) |
 | Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | Though I Am an Inept Villainess Cour 2 | https://anilist.co/anime/217070 |  |
+| ghost／yoru no hate | ghost – end of night | https://anilist.co/anime/194213 |  |
 {.dense}
 
 ## Requestable Shows
@@ -163,7 +174,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Show Name | English Show Name | AniList Link | Airing Time (UTC) |
 | :-------- | :---------------- | :----------- | :---------------: |
 | Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita | Romelia War Chronicle | https://anilist.co/anime/180894 | December 26 at 13:00 |
-| Spirit Circle | Spirit Circle | https://anilist.co/anime/219548 | December 27 at 09:00 |
 | Xing Men | Star Gate | https://anilist.co/anime/168102 | December 31 at 02:00 |
 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend | https://anilist.co/anime/202503 | December 30 at 15:00 |
 {.dense}
