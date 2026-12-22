@@ -29,7 +29,7 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 | Historié | Historié | https://anilist.co/anime/205130 |  |
 | Love Live! Hasunosora Jogakuin School Idol Club | Love Live! Hasunosora Jogakuin School Idol Club | https://anilist.co/anime/210157 |  |
 | Magic Knight Rayearth (2026) | Magic Knight Rayearth (2026) | https://anilist.co/anime/178868 | [Link](https://ani.social/post/40823951) |
-| Kyouran Reijou Nia Liston | Nia Liston: The Merciless Maiden | https://anilist.co/anime/206949 | [Link](https://ani.social/post/40772659) |
+| Kyouran Reijou Nia Liston | Nia Liston: The Merciless Maiden | https://anilist.co/anime/206949 | [Link](https://ani.social/post/41083561) |
 | Kakunaru Ue wa | Now That We Draw | https://anilist.co/anime/202564 |  |
 | Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru | REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF "ADVICES TO PROGRESS THROUGH THE DUNGEONS" | https://anilist.co/anime/209224 |  |
 | Akazukin, Tabi no Tochuu de Shitai to Deau. | Red Riding Hood: A Detective Story | https://anilist.co/anime/214969 |  |
@@ -180,6 +180,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Atashinchi NEXT 3 | Atashinchi NEXT 3 | https://anilist.co/anime/219924 | January 01 at 09:00 |
 | Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita | Romelia War Chronicle | https://anilist.co/anime/180894 | December 26 at 13:00 |
 | Xing Men | Star Gate | https://anilist.co/anime/168102 | December 31 at 02:00 |
+| Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu | The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me | https://anilist.co/anime/207782 | January 01 at 13:30 |
 | Sudachi no Maoujou | The Fledgling Demon Lord's Starter Shop | https://anilist.co/anime/213497 | December 31 at 14:30 |
 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend | https://anilist.co/anime/202503 | December 30 at 15:00 |
 {.dense}
