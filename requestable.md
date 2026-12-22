@@ -43,7 +43,7 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 | The Fable 2nd Season | The Fable Season 2 | https://anilist.co/anime/210199 |  |
 | Ki ni Natteru Hito ga Otoko ja Nakatta | The Guy She Was Interested In Wasn't a Guy At All | https://anilist.co/anime/186822 |  |
 | Himekishi-sama no Himo | The Kept Man of the Princess Knight | https://anilist.co/anime/186741 |  |
-| Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? | The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life | https://anilist.co/anime/207329 | [Link](https://ani.social/post/40778647) |
+| Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? | The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life | https://anilist.co/anime/207329 | [Link](https://ani.social/post/41089530) |
 | Koori no Jouheki 2nd Season | The Ramparts of Ice Season 2 | https://anilist.co/anime/213805 | [Link](https://ani.social/post/40869955) |
 | Sekai Saikyou no Majo, Hajimemashita | The World's Strongest Witch | https://anilist.co/anime/211778 | [Link](https://ani.social/post/40819942) |
 | Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | Though I Am an Inept Villainess Cour 2 | https://anilist.co/anime/217070 |  |
@@ -183,4 +183,5 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu | The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me | https://anilist.co/anime/207782 | January 01 at 13:30 |
 | Sudachi no Maoujou | The Fledgling Demon Lord's Starter Shop | https://anilist.co/anime/213497 | December 31 at 14:30 |
 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend | https://anilist.co/anime/202503 | December 30 at 15:00 |
+| Zombie no Afureta Sekai de Ore dake ga Osowarenai | Zombie no Afureta Sekai de Ore dake ga Osowarenai | https://anilist.co/anime/174427 | January 01 at 16:00 |
 {.dense}
