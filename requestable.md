@@ -136,7 +136,7 @@ These shows have had episodes air already, but no thread was created because the
 | Tensei Goblin Dakedo Shitsumon Aru? | So What's Wrong with Getting Reborn as a Goblin? | https://anilist.co/anime/209219 | Episode 12 |
 | Douluo Dalu 2: Jueshi Tangmen | Soul Land 2: The Peerless Tang Clan | https://anilist.co/anime/137683 | Episode 184 |
 | Meitantei Precure! | Star Detective Precure! | https://anilist.co/anime/202957 | Episode 46 |
-| Gensou Suikoden | Suikoden | https://anilist.co/anime/187316 | Episode 11 |
+| Gensou Suikoden | Suikoden | https://anilist.co/anime/187316 | Episode 12 |
 | Choujun! Choujou Senpai | Super Psychic Policeman Chojo | https://anilist.co/anime/200294 | Episode 11 |
 | Sylvanian Families: Freya no Colorful Everyday | Sylvanian Families: Freya no Colorful Everyday | https://anilist.co/anime/218942 | Episode 12 |
 | TANK CHAIR: Sensha Isu | TANK CHAIR | https://anilist.co/anime/209499 | Episode 12 |
@@ -168,7 +168,7 @@ These shows have had episodes air already, but no thread was created because the
 | Yuusanchi! from Yuuhachi | YU-SANCHi! from YU-HACHi | https://anilist.co/anime/214593 | Episode 23 |
 | Yi Nian Yongheng 4 | Yi Nian Yongheng 4 | https://anilist.co/anime/199409 | Episode 24 |
 | Yuruyuru Zukan | Yuruyuru Zukan | https://anilist.co/anime/213298 | Episode 12 |
-| mofusand | mofusand | https://anilist.co/anime/204656 | Episode 50 |
+| mofusand | mofusand | https://anilist.co/anime/204656 | Episode 51 |
 {.dense}
 
 ## Upcoming Shows
