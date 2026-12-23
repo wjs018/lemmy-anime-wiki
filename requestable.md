@@ -181,6 +181,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw | https://anilist.co/anime/202282 | December 29 at 15:00 |
 | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | https://anilist.co/anime/205289 | December 31 at 15:00 |
 | Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita | Romelia War Chronicle | https://anilist.co/anime/180894 | December 26 at 13:00 |
+| Shin Oishinbo | Shin Oishinbo | https://anilist.co/anime/217008 | January 01 at 17:00 |
 | Xing Men | Star Gate | https://anilist.co/anime/168102 | December 31 at 02:00 |
 | Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu | The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me | https://anilist.co/anime/207782 | January 01 at 13:30 |
 | Sudachi no Maoujou | The Fledgling Demon Lord's Starter Shop | https://anilist.co/anime/213497 | December 31 at 14:30 |
