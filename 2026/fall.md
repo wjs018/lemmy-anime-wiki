@@ -291,6 +291,7 @@ Episode|Link
 9|[Link](https://ani.social/post/40190373)
 10|[Link](https://ani.social/post/40493028)
 11|[Link](https://ani.social/post/40819944)
+12|[Link](https://ani.social/post/41129548)
 {.dense}
 
 ## Seitokai ni mo Ana wa Aru! • Even the Student Council Has Its Holes!
@@ -325,6 +326,7 @@ Episode|Link
 9|[Link](https://ani.social/post/40190323)
 10|[Link](https://ani.social/post/40493002)
 11|[Link](https://ani.social/post/40819942)
+12|[Link](https://ani.social/post/41129547)
 {.dense}
 
 ## Tempal: Item no Chikara • Overgeared
