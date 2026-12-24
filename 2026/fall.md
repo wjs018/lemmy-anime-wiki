@@ -172,6 +172,7 @@ Episode|Link
 10|[Link](https://ani.social/post/40234834)
 11|[Link](https://ani.social/post/40546198)
 12|[Link](https://ani.social/post/40869955)
+13|[Link](https://ani.social/post/41179286)
 {.dense}
 
 ## Kusuriya no Hitorigoto 3rd Season • The Apothecary Diaries Season 3
