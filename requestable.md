@@ -191,5 +191,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu | The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me | https://anilist.co/anime/207782 | January 01 at 13:30 |
 | Sudachi no Maoujou | The Fledgling Demon Lord's Starter Shop | https://anilist.co/anime/213497 | December 31 at 14:30 |
 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend | https://anilist.co/anime/202503 | December 30 at 15:00 |
+| Mairimashita! Iruma-kun: if Episode of Mafia | Welcome to Demon School! Iruma-kun: IruMafia Edition | https://anilist.co/anime/207251 | January 04 at 14:00 |
 | Zombie no Afureta Sekai de Ore dake ga Osowarenai | Zombie no Afureta Sekai de Ore dake ga Osowarenai | https://anilist.co/anime/174427 | January 01 at 16:00 |
 {.dense}
