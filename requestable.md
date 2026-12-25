@@ -186,6 +186,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita | Romelia War Chronicle | https://anilist.co/anime/180894 | December 26 at 13:00 |
 | Shin Oishinbo | Shin Oishinbo | https://anilist.co/anime/217008 | January 01 at 17:00 |
 | Xing Men | Star Gate | https://anilist.co/anime/168102 | December 31 at 02:00 |
+| Arafou Kenja no Isekai Seikatsu Nikki | The Diary of a Middle-Aged Sage's Carefree Life in Another World | https://anilist.co/anime/211258 | January 04 at 12:30 |
 | Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu | The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me | https://anilist.co/anime/207782 | January 01 at 13:30 |
 | Sudachi no Maoujou | The Fledgling Demon Lord's Starter Shop | https://anilist.co/anime/213497 | December 31 at 14:30 |
 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend | https://anilist.co/anime/202503 | December 30 at 15:00 |
