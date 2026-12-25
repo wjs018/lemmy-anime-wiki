@@ -121,7 +121,7 @@ These shows have had episodes air already, but no thread was created because the
 | Pocket Monsters (2023) | Pokémon Horizons: The Series | https://anilist.co/anime/158871 | Episode 162 |
 | Pop Pap Polters | Pop Pap Polters | https://anilist.co/anime/217787 | Episode 12 |
 | Punirunes Puni 4 | Punirunes Puni 4 | https://anilist.co/anime/216860 | Episode 12 |
-| Zhen Hun Jie 5 | RAKSHASA STREET 5 | https://anilist.co/anime/202846 | Episode 2 |
+| Zhen Hun Jie 5 | RAKSHASA STREET 5 | https://anilist.co/anime/202846 | Episode 3 |
 | Tanuki to Kitsune (TV) | Raccoon Dog and Fox | https://anilist.co/anime/218011 | Episode 12 |
 | Ranma 1/2 (2024) 3rd Season | Ranma1/2 (2024) Season 3 | https://anilist.co/anime/209872 | Episode 9 |
 | Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai | Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! | https://anilist.co/anime/186541 | Episode 12 |
