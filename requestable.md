@@ -21,7 +21,7 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 | Kekkaishi no Ichirinka | Bride of the Barrier Master | https://anilist.co/anime/197619 |  |
 | CHERRY AND VIRGIN | CHERRY AND VIRGIN | https://anilist.co/anime/210309 |  |
 | Dengeki Daisy | Dengeki Daisy | https://anilist.co/anime/213052 |  |
-| Seitokai ni mo Ana wa Aru! | Even the Student Council Has Its Holes! | https://anilist.co/anime/191656 | [Link](https://ani.social/post/40958920) |
+| Seitokai ni mo Ana wa Aru! | Even the Student Council Has Its Holes! | https://anilist.co/anime/191656 | [Link](https://ani.social/post/41265736) |
 | Giant Ojou-sama | Giant Ojosama | https://anilist.co/anime/187303 |  |
 | Golden Kamuy: Saishuushou - Bousou Ressha-hen | Golden Kamuy: Saishuushou - Bousou Ressha-hen | https://anilist.co/anime/210073 |  |
 | Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu. | Hello, I am a Witch and my Crush Wants me to Make a Love Potion! | https://anilist.co/anime/207191 | [Link](https://ani.social/post/41040931) |
