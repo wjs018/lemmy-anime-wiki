@@ -67,7 +67,7 @@ These shows have had episodes air already, but no thread was created because the
 | Battle Spirits [Re] Zekkai no Kuu | Battle Spirits [Re] Zekkai No Ku | https://anilist.co/anime/187990 | Episode 11 |
 | Datte Boku wa | Because I Am... | https://anilist.co/anime/220813 | Episode 1 |
 | Guangyin Zhi Wai 2 | Beyond Time's Gaze 2 | https://anilist.co/anime/213356 | Episode 27 |
-| Black Clover 2nd Season | Black Clover Season 2 | https://anilist.co/anime/195604 | Episode 12 |
+| Black Clover 2nd Season | Black Clover Season 2 | https://anilist.co/anime/195604 | Episode 13 |
 | Ao no Hako Season 2 | Blue Box Season 2 | https://anilist.co/anime/189123 | Episode 11 |
 | Chibi Godzilla no Gyakushuu Season 4 | Chibi Godzilla Raids Again Season 4 | https://anilist.co/anime/218008 | Episode 20 |
 | Chitose-kun wa Ramune Bin no Naka Part 2 | Chitose Is in the Ramune Bottle 2nd Cour | https://anilist.co/anime/198727 | Episode 11 |
@@ -141,7 +141,6 @@ These shows have had episodes air already, but no thread was created because the
 | TANK CHAIR: Sensha Isu | TANK CHAIR | https://anilist.co/anime/209499 | Episode 12 |
 | Tetsuryou! meet with Tetsudou Musume | TETSURYO! Meet With Tetsudou Musume | https://anilist.co/anime/199594 | Episode 12 |
 | Tougen Anki: Nikko・Kegon no Taki-hen | TOUGEN ANKI: Nikko Kegon Falls Arc | https://anilist.co/anime/204650 | Episode 12 |
-| Takopii no Genzai: Arigatou, Mata Ashita | Takopii no Genzai: Arigatou, Mata Ashita | https://anilist.co/anime/212539 | Episode 1 |
 | Kusuriya no Hitorigoto: Bouhi no Hihou | The Apothecary Diaries: The Late Lady’s Treasure | https://anilist.co/anime/200929 | Episode 1 |
 | Shiotaiou no Satou-san ga Ore ni dake Amai | The Cold Sato-san is Only Sweet to Me | https://anilist.co/anime/209502 | Episode 12 |
 | Tantei wa Mou, Shindeiru. Season 2 | The Detective Is Already Dead Season 2 | https://anilist.co/anime/152677 | Episode 12 |
@@ -182,6 +181,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Haru to Gen: 70-sai, Hajimete Kosodate | Haru to Gen: 70-sai, Hajimete Kosodate | https://anilist.co/anime/216858 | January 04 at 12:56 |
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
 | MARRIAGETOXIN 2nd Season | MARRIAGETOXIN Season 2 | https://anilist.co/anime/213752 | January 05 at 14:00 |
+| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season | Medaka Kuroiwa is Impervious to My Charms Season 2 | https://anilist.co/anime/188892 | January 05 at 15:00 |
 | Mera×Death: Shinigami to Boku no Ijou na Koi | Mera×Death: Shinigami to Boku no Ijou na Koi | https://anilist.co/anime/217433 | January 05 at 13:00 |
 | Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | My Sword Saint Master Is Too Cute to Live With! | https://anilist.co/anime/206798 | January 03 at 16:05 |
 | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | https://anilist.co/anime/205289 | December 31 at 15:00 |
