@@ -87,7 +87,7 @@ These shows have had episodes air already, but no thread was created because the
 | GelPiyo 2 | GelPiyo 2 | https://anilist.co/anime/217282 | Episode 10 |
 | Ghost Meets Gal! | Ghost Meets Gal! | https://anilist.co/anime/214703 | Episode 14 |
 | Girls und Panzer: Motto Love Love Sakusen desu! | Girls und Panzer: Motto Love Love Sakusen desu! | https://anilist.co/anime/188034 | Episode 12 |
-| Kyoufu Collector | HORROR COLLECTOR | https://anilist.co/anime/203473 | Episode 11 |
+| Kyoufu Collector | HORROR COLLECTOR | https://anilist.co/anime/203473 | Episode 12 |
 | Hotel Inhumans 2nd Season | HOTEL INHUMANS Season 2 | https://anilist.co/anime/199426 | Episode 12 |
 | Holo no Graffiti | Holo no Graffiti | https://anilist.co/anime/118123 | Episode 397 |
 | Hotaru no Yomeiri: Choitashi | Hotaru no Yomeiri: Choitashi | https://anilist.co/anime/218938 | Episode 11 |
