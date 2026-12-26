@@ -181,12 +181,14 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw | https://anilist.co/anime/202282 | December 29 at 16:00 |
 | Haru to Gen: 70-sai, Hajimete Kosodate | Haru to Gen: 70-sai, Hajimete Kosodate | https://anilist.co/anime/216858 | January 04 at 12:56 |
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
+| MARRIAGETOXIN 2nd Season | MARRIAGETOXIN Season 2 | https://anilist.co/anime/213752 | January 05 at 14:00 |
 | Mera×Death: Shinigami to Boku no Ijou na Koi | Mera×Death: Shinigami to Boku no Ijou na Koi | https://anilist.co/anime/217433 | January 05 at 13:00 |
 | Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | My Sword Saint Master Is Too Cute to Live With! | https://anilist.co/anime/206798 | January 03 at 16:05 |
 | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | https://anilist.co/anime/205289 | December 31 at 15:00 |
 | ONE PIECE | ONE PIECE | https://anilist.co/anime/21 | January 03 at 15:16 |
 | Shin Oishinbo | Shin Oishinbo | https://anilist.co/anime/217008 | January 01 at 17:00 |
 | Xing Men | Star Gate | https://anilist.co/anime/168102 | December 31 at 02:00 |
+| Matsurika Kanriden | Tales of Matsurika: The Girl Who Never Forgets | https://anilist.co/anime/199590 | January 05 at 14:00 |
 | Arafou Kenja no Isekai Seikatsu Nikki | The Diary of a Middle-Aged Sage's Carefree Life in Another World | https://anilist.co/anime/211258 | January 04 at 12:30 |
 | Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu | The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me | https://anilist.co/anime/207782 | January 01 at 13:30 |
 | Sudachi no Maoujou | The Fledgling Demon Lord's Starter Shop | https://anilist.co/anime/213497 | December 31 at 14:30 |
