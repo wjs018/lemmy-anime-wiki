@@ -128,6 +128,7 @@ These shows have had episodes air already, but no thread was created because the
 | Tensei Shitara Ken Deshita 2nd Season | Reincarnated as a Sword Season 2 | https://anilist.co/anime/159042 | Episode 12 |
 | Xian Ni | Renegade Immortal | https://anilist.co/anime/137653 | Episode 172 |
 | Rilakkuma | Rilakkuma | https://anilist.co/anime/183231 | Episode 38 |
+| Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita | Romelia War Chronicle | https://anilist.co/anime/180894 | Episode 13 |
 | Sazae-san | Sazae-san | https://anilist.co/anime/2406 | Episode 2863 |
 | Crayon Shin-chan | Shin Chan | https://anilist.co/anime/966 | Episode 1367 |
 | Sirotan | Sirotan | https://anilist.co/anime/209709 | Episode 12 |
@@ -180,10 +181,10 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw | https://anilist.co/anime/202282 | December 29 at 16:00 |
 | Haru to Gen: 70-sai, Hajimete Kosodate | Haru to Gen: 70-sai, Hajimete Kosodate | https://anilist.co/anime/216858 | January 04 at 12:56 |
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
+| Mera×Death: Shinigami to Boku no Ijou na Koi | Mera×Death: Shinigami to Boku no Ijou na Koi | https://anilist.co/anime/217433 | January 05 at 13:00 |
 | Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | My Sword Saint Master Is Too Cute to Live With! | https://anilist.co/anime/206798 | January 03 at 16:05 |
 | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | https://anilist.co/anime/205289 | December 31 at 15:00 |
 | ONE PIECE | ONE PIECE | https://anilist.co/anime/21 | January 03 at 15:16 |
-| Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita | Romelia War Chronicle | https://anilist.co/anime/180894 | December 26 at 13:00 |
 | Shin Oishinbo | Shin Oishinbo | https://anilist.co/anime/217008 | January 01 at 17:00 |
 | Xing Men | Star Gate | https://anilist.co/anime/168102 | December 31 at 02:00 |
 | Arafou Kenja no Isekai Seikatsu Nikki | The Diary of a Middle-Aged Sage's Carefree Life in Another World | https://anilist.co/anime/211258 | January 04 at 12:30 |
