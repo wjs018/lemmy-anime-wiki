@@ -149,7 +149,7 @@ These shows have had episodes air already, but no thread was created because the
 | Shuiro no Kamen | The Vermilion Mask | https://anilist.co/anime/195571 | Episode 12 |
 | Tirori Mix (2026) | Tirori Mix (2026) | https://anilist.co/anime/220855 | Episode 1 |
 | Tokyo Revengers: Santen Sensou-hen | Tokyo Revengers: War of the Three Titans Arc | https://anilist.co/anime/178083 | Episode 13 |
-| Umayuru: Full Gate! | Umayuru: Full Gate! | https://anilist.co/anime/215835 | Episode 12 |
+| Umayuru: Full Gate! | Umayuru: Full Gate! | https://anilist.co/anime/215835 | Episode 13 |
 | Oji-san wa Kawaii Mono ga Osuki. | Uncle's Obsession with Cute Things | https://anilist.co/anime/202079 | Episode 12 |
 | Vertex Force | Vertex Force | https://anilist.co/anime/209562 | Episode 12 |
 | Xue Zhong Han Dao Xíng | Warriors Brisk in Snow | https://anilist.co/anime/122510 | Episode 5 |
@@ -179,6 +179,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | MARRIAGETOXIN 2nd Season | MARRIAGETOXIN Season 2 | https://anilist.co/anime/213752 | January 05 at 14:00 |
 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season | Medaka Kuroiwa is Impervious to My Charms Season 2 | https://anilist.co/anime/188892 | January 05 at 15:00 |
 | Mera×Death: Shinigami to Boku no Ijou na Koi | Mera×Death: Shinigami to Boku no Ijou na Koi | https://anilist.co/anime/217433 | January 05 at 13:00 |
+| Isekai Tensei Soudouki | Multi-mind Mayhem | https://anilist.co/anime/209221 | January 06 at 13:00 |
 | Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | My Sword Saint Master Is Too Cute to Live With! | https://anilist.co/anime/206798 | January 03 at 16:05 |
 | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | https://anilist.co/anime/205289 | December 31 at 15:00 |
 | ONE PIECE | ONE PIECE | https://anilist.co/anime/21 | January 03 at 15:16 |
