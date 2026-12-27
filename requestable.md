@@ -33,7 +33,7 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 | SEKIRO: NO DEFEAT | SEKIRO: NO DEFEAT | https://anilist.co/anime/197620 |  |
 | Shishite Ikiru SSS-kyuu Hunter | SSS-Class Revival Hunter | https://anilist.co/anime/216624 |  |
 | Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season | Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 | https://anilist.co/anime/181951 |  |
-| Spirit Circle | Spirit Circle | https://anilist.co/anime/219548 |  |
+| Spirit Circle | Spirit Circle | https://anilist.co/anime/219548 | [Link](https://ani.social/post/41293408) |
 | THE ONE PIECE | THE ONE PIECE | https://anilist.co/anime/171630 |  |
 | Neko to Ryuu 2nd Season | The Cat and the Dragon Season 2 | https://anilist.co/anime/217011 |  |
 | The Fable 2nd Season | The Fable Season 2 | https://anilist.co/anime/210199 |  |
@@ -55,6 +55,7 @@ These shows have had episodes air already, but no thread was created because the
 | Kikansha no Mahou wa Tokubetsu desu 2nd Season | A Returner's Magic Should be Special Season 2 | https://anilist.co/anime/172192 | Episode 12 |
 | Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu | A Tale of the Secret Saint | https://anilist.co/anime/187402 | Episode 13 |
 | Diamond no Ace act II: Second Season Part 2 | Ace of the Diamond act II -Second Season- | https://anilist.co/anime/213658 | Episode 11 |
+| Aoashi 2nd Season | Aoashi Season 2 | https://anilist.co/anime/191788 | Episode 13 |
 | Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season | As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | https://anilist.co/anime/185756 | Episode 12 |
 | BEYBLADE X | BEYBLADE X | https://anilist.co/anime/165159 | Episode 146 |
 | Battle Spirits [Re] Zekkai no Kuu | Battle Spirits [Re] Zekkai No Ku | https://anilist.co/anime/187990 | Episode 11 |
@@ -100,7 +101,7 @@ These shows have had episodes air already, but no thread was created because the
 | Maomao no Hitorigoto 3rd Season | Maomao no Hitorigoto 3rd Season | https://anilist.co/anime/218532 | Episode 12 |
 | Dawang Raoming 3 | Master's Mercy 3 | https://anilist.co/anime/199353 | Episode 13 |
 | Mazenchu | Mazenchu | https://anilist.co/anime/217577 | Episode 12 |
-| Yozakura-san Chi no Daisakusen 2nd Season Part 2 | Mission: Yozakura Family Season 2 Part 2 | https://anilist.co/anime/213657 | Episode 11 |
+| Yozakura-san Chi no Daisakusen 2nd Season Part 2 | Mission: Yozakura Family Season 2 Part 2 | https://anilist.co/anime/213657 | Episode 12 |
 | Kanojo no Tomodachi | My Girlfriend's Friend | https://anilist.co/anime/211877 | Episode 12 |
 | Kanojo no Tomodachi Mini Anime Gekijou | My Girlfriend's Friend Mini Anime | https://anilist.co/anime/217782 | Episode 12 |
 | Nezumi-kun no Chokki (TV) 2nd Season | Nezumi-kun no Chokki (TV) 2nd Season | https://anilist.co/anime/214968 | Episode 12 |
@@ -170,7 +171,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 
 | Show Name | English Show Name | AniList Link | Airing Time (UTC) |
 | :-------- | :---------------- | :----------- | :---------------: |
-| Aoashi 2nd Season | Aoashi Season 2 | https://anilist.co/anime/191788 | December 27 at 09:00 |
 | Atashinchi NEXT 3 | Atashinchi NEXT 3 | https://anilist.co/anime/219924 | January 01 at 09:00 |
 | Hagure Idol: Jigoku-hen | Booty Royale: Never Go Down Without a Fight! | https://anilist.co/anime/219621 | January 03 at 16:05 |
 | Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw | https://anilist.co/anime/202282 | December 29 at 16:00 |
