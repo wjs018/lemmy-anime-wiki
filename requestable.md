@@ -124,7 +124,7 @@ These shows have had episodes air already, but no thread was created because the
 | Xian Ni | Renegade Immortal | https://anilist.co/anime/137653 | Episode 172 |
 | Rilakkuma | Rilakkuma | https://anilist.co/anime/183231 | Episode 38 |
 | Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita | Romelia War Chronicle | https://anilist.co/anime/180894 | Episode 13 |
-| Sazae-san | Sazae-san | https://anilist.co/anime/2406 | Episode 2863 |
+| Sazae-san | Sazae-san | https://anilist.co/anime/2406 | Episode 2864 |
 | Crayon Shin-chan | Shin Chan | https://anilist.co/anime/966 | Episode 1367 |
 | Sirotan | Sirotan | https://anilist.co/anime/209709 | Episode 12 |
 | Tensei Goblin Dakedo Shitsumon Aru? | So What's Wrong with Getting Reborn as a Goblin? | https://anilist.co/anime/209219 | Episode 12 |
