@@ -174,8 +174,10 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Atashinchi NEXT 3 | Atashinchi NEXT 3 | https://anilist.co/anime/219924 | January 01 at 09:00 |
 | Hagure Idol: Jigoku-hen | Booty Royale: Never Go Down Without a Fight! | https://anilist.co/anime/219621 | January 03 at 16:05 |
 | Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw | https://anilist.co/anime/202282 | December 29 at 16:00 |
+| Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | Gacha Girl Corps | https://anilist.co/anime/194030 | January 07 at 12:25 |
 | Haru to Gen: 70-sai, Hajimete Kosodate | Haru to Gen: 70-sai, Hajimete Kosodate | https://anilist.co/anime/216858 | January 04 at 12:56 |
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
+| Isshiki-san wa Koi wo Shiritai. | Isshiki-san Wants to Know Love | https://anilist.co/anime/200578 | January 07 at 12:30 |
 | MARRIAGETOXIN 2nd Season | MARRIAGETOXIN Season 2 | https://anilist.co/anime/213752 | January 05 at 14:00 |
 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season | Medaka Kuroiwa is Impervious to My Charms Season 2 | https://anilist.co/anime/188892 | January 05 at 15:00 |
 | Mera×Death: Shinigami to Boku no Ijou na Koi | Mera×Death: Shinigami to Boku no Ijou na Koi | https://anilist.co/anime/217433 | January 05 at 13:00 |
