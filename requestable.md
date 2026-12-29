@@ -69,6 +69,7 @@ These shows have had episodes air already, but no thread was created because the
 | Juuou Mujin Dandivine | Dandivine | https://anilist.co/anime/213068 | Episode 12 |
 | Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1225 |
 | Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 9 |
+| Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw | https://anilist.co/anime/202282 | Episode 2 |
 | Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 947 |
 | Dragon Ball Super: Beerus | Dragon Ball Super: Beerus | https://anilist.co/anime/206814 | Episode 12 |
 | Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta | Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | https://anilist.co/anime/200455 | Episode 12 |
@@ -174,7 +175,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Atashinchi NEXT 3 | Atashinchi NEXT 3 | https://anilist.co/anime/219924 | January 01 at 09:00 |
 | Hagure Idol: Jigoku-hen | Booty Royale: Never Go Down Without a Fight! | https://anilist.co/anime/219621 | January 03 at 16:05 |
 | Charisma | Charisma | https://anilist.co/anime/203116 | January 07 at 14:56 |
-| Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw | https://anilist.co/anime/202282 | December 29 at 16:00 |
 | Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | Gacha Girl Corps | https://anilist.co/anime/194030 | January 07 at 12:25 |
 | Haru to Gen: 70-sai, Hajimete Kosodate | Haru to Gen: 70-sai, Hajimete Kosodate | https://anilist.co/anime/216858 | January 04 at 12:56 |
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
