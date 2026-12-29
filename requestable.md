@@ -181,6 +181,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Isekai Douraku ni Akitara | Isekai Douraku ni Akitara | https://anilist.co/anime/219866 | January 07 at 15:00 |
 | Isshiki-san wa Koi wo Shiritai. | Isshiki-san Wants to Know Love | https://anilist.co/anime/200578 | January 07 at 12:30 |
 | MARRIAGETOXIN 2nd Season | MARRIAGETOXIN Season 2 | https://anilist.co/anime/213752 | January 05 at 14:00 |
+| MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | https://anilist.co/anime/195448 | December 31 at 12:00 |
 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season | Medaka Kuroiwa is Impervious to My Charms Season 2 | https://anilist.co/anime/188892 | January 05 at 15:00 |
 | Mera×Death: Shinigami to Boku no Ijou na Koi | Mera×Death: Shinigami to Boku no Ijou na Koi | https://anilist.co/anime/217433 | January 05 at 13:00 |
 | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | https://anilist.co/anime/220422 | January 07 at 12:55 |
