@@ -192,6 +192,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | ONE PIECE | ONE PIECE | https://anilist.co/anime/21 | January 03 at 15:16 |
 | Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku | Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP! | https://anilist.co/anime/183960 | January 07 at 15:30 |
 | Shin Oishinbo | Shin Oishinbo | https://anilist.co/anime/217008 | January 01 at 17:00 |
+| Shin Samurai-den YAIBA 2 | Shin Samurai-den YAIBA 2 | https://anilist.co/anime/199337 | January 09 at 08:30 |
 | Xing Men | Star Gate | https://anilist.co/anime/168102 | December 31 at 02:00 |
 | Matsurika Kanriden | Tales of Matsurika: The Girl Who Never Forgets | https://anilist.co/anime/199590 | January 05 at 14:00 |
 | Arafou Kenja no Isekai Seikatsu Nikki | The Diary of a Middle-Aged Sage's Carefree Life in Another World | https://anilist.co/anime/211258 | January 04 at 12:30 |
