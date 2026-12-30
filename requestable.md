@@ -169,6 +169,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 
 | Show Name | English Show Name | AniList Link | Airing Time (UTC) |
 | :-------- | :---------------- | :----------- | :---------------: |
+| ARCANADEA | ARCANADEA | https://anilist.co/anime/185697 | January 09 at 16:30 |
 | Aoharu Once More | Aoharu Once More | https://anilist.co/anime/216404 | January 07 at 17:00 |
 | Jirai nan desu ka? Chihara-san | Are You a Jirai Girl, Chihara-san? | https://anilist.co/anime/204579 | January 07 at 15:26 |
 | Atashinchi NEXT 3 | Atashinchi NEXT 3 | https://anilist.co/anime/219924 | January 01 at 09:00 |
