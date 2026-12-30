@@ -78,7 +78,6 @@ These shows have had episodes air already, but no thread was created because the
 | Hotaru no Yomeiri | Firefly Wedding | https://anilist.co/anime/205909 | Episode 12 |
 | Kanata Kara | From Far Away | https://anilist.co/anime/209463 | Episode 12 |
 | Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku | Full Clearing Another World under a Goddess with Zero Believers | https://anilist.co/anime/205896 | Episode 12 |
-| Gekkan! Nanmono Anime | Gekkan! Nanmono Anime | https://anilist.co/anime/188753 | Episode 20 |
 | GelPiyo 2 | GelPiyo 2 | https://anilist.co/anime/217282 | Episode 10 |
 | Ghost Meets Gal! | Ghost Meets Gal! | https://anilist.co/anime/214703 | Episode 14 |
 | Girls und Panzer: Motto Love Love Sakusen desu! | Girls und Panzer: Motto Love Love Sakusen desu! | https://anilist.co/anime/188034 | Episode 12 |
@@ -177,6 +176,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Cardfight!! Vanguard Veil Lift | Cardfight!! Vanguard Veil Lift | https://anilist.co/anime/214537 | January 08 at 23:00 |
 | Charisma | Charisma | https://anilist.co/anime/203116 | January 07 at 14:56 |
 | Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | Gacha Girl Corps | https://anilist.co/anime/194030 | January 07 at 12:25 |
+| Gekkan! Nanmono Anime | Gekkan! Nanmono Anime | https://anilist.co/anime/188753 | December 31 at 04:00 |
 | Haru to Gen: 70-sai, Hajimete Kosodate | Haru to Gen: 70-sai, Hajimete Kosodate | https://anilist.co/anime/216858 | January 04 at 12:56 |
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
 | Isekai Douraku ni Akitara | Isekai Douraku ni Akitara | https://anilist.co/anime/219866 | January 07 at 15:00 |
