@@ -207,5 +207,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Toratsugumi: Tsugumi Project | Toratsugumi: Tsugumi Project | https://anilist.co/anime/214055 | January 07 at 14:30 |
 | Wanpaku! Touken Ranbu | Wanpaku! Touken Ranbu | https://anilist.co/anime/173334 | January 06 at 00:54 |
 | Mairimashita! Iruma-kun: if Episode of Mafia | Welcome to Demon School! Iruma-kun: IruMafia Edition | https://anilist.co/anime/207251 | January 04 at 14:00 |
+| Kizuguchi to Houtai | Wound and Bandage | https://anilist.co/anime/214049 | January 09 at 17:00 |
 | Zombie no Afureta Sekai de Ore dake ga Osowarenai | Zombie no Afureta Sekai de Ore dake ga Osowarenai | https://anilist.co/anime/174427 | January 01 at 16:00 |
 {.dense}
