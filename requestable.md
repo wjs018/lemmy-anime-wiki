@@ -73,7 +73,6 @@ These shows have had episodes air already, but no thread was created because the
 | Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 947 |
 | Dragon Ball Super: Beerus | Dragon Ball Super: Beerus | https://anilist.co/anime/206814 | Episode 12 |
 | Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta | Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | https://anilist.co/anime/200455 | Episode 12 |
-| Evergreen | Evergreen | https://anilist.co/anime/220237 | Episode 1 |
 | Fanren Xiu Xian Zhuan Di Wu Ji | Fanren Xiu Xian Zhuan Di Wu Ji | https://anilist.co/anime/202851 | Episode 30 |
 | Hotaru no Yomeiri | Firefly Wedding | https://anilist.co/anime/205909 | Episode 12 |
 | Kanata Kara | From Far Away | https://anilist.co/anime/209463 | Episode 12 |
@@ -191,6 +190,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | My Sword Saint Master Is Too Cute to Live With! | https://anilist.co/anime/206798 | January 03 at 16:05 |
 | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | https://anilist.co/anime/205289 | December 31 at 15:00 |
 | ONE PIECE | ONE PIECE | https://anilist.co/anime/21 | January 03 at 15:16 |
+| One Punch Man 3 Part 2 | One Punch Man Season 3 Part 2 | https://anilist.co/anime/204747 | January 09 at 14:00 |
 | Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku | Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP! | https://anilist.co/anime/183960 | January 07 at 15:30 |
 | Shin Oishinbo | Shin Oishinbo | https://anilist.co/anime/217008 | January 01 at 17:00 |
 | Shin Samurai-den YAIBA 2 | Shin Samurai-den YAIBA 2 | https://anilist.co/anime/199337 | January 09 at 08:30 |
