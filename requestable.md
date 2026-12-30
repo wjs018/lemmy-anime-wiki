@@ -137,7 +137,7 @@ These shows have had episodes air already, but no thread was created because the
 | Tougen Anki: Nikko・Kegon no Taki-hen | TOUGEN ANKI: Nikko Kegon Falls Arc | https://anilist.co/anime/204650 | Episode 12 |
 | Kusuriya no Hitorigoto: Bouhi no Hihou | The Apothecary Diaries: The Late Lady’s Treasure | https://anilist.co/anime/200929 | Episode 1 |
 | Shiotaiou no Satou-san ga Ore ni dake Amai | The Cold Sato-san is Only Sweet to Me | https://anilist.co/anime/209502 | Episode 12 |
-| Tantei wa Mou, Shindeiru. Season 2 | The Detective Is Already Dead Season 2 | https://anilist.co/anime/152677 | Episode 12 |
+| Tantei wa Mou, Shindeiru. Season 2 | The Detective Is Already Dead Season 2 | https://anilist.co/anime/152677 | Episode 13 |
 | Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru | The Exiled Heavy Knight Knows How to Game the System | https://anilist.co/anime/180136 | Episode 26 |
 | Diyi Xulie 2 | The First Order 2 | https://anilist.co/anime/206283 | Episode 2 |
 | Da Xia Shou Mu Ren | The Guardian of Daxia | https://anilist.co/anime/214974 | Episode 29 |
@@ -183,6 +183,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Isshiki-san wa Koi wo Shiritai. | Isshiki-san Wants to Know Love | https://anilist.co/anime/200578 | January 07 at 12:30 |
 | MARRIAGETOXIN 2nd Season | MARRIAGETOXIN Season 2 | https://anilist.co/anime/213752 | January 05 at 14:00 |
 | MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | https://anilist.co/anime/195448 | December 31 at 12:00 |
+| MURCIÉLAGO | MURCIÉLAGO | https://anilist.co/anime/213877 | January 09 at 13:30 |
 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season | Medaka Kuroiwa is Impervious to My Charms Season 2 | https://anilist.co/anime/188892 | January 05 at 15:00 |
 | Mera×Death: Shinigami to Boku no Ijou na Koi | Mera×Death: Shinigami to Boku no Ijou na Koi | https://anilist.co/anime/217433 | January 05 at 13:00 |
 | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | https://anilist.co/anime/220422 | January 07 at 12:55 |
