@@ -182,6 +182,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
 | Isekai Douraku ni Akitara | Isekai Douraku ni Akitara | https://anilist.co/anime/219866 | January 07 at 15:00 |
 | Isshiki-san wa Koi wo Shiritai. | Isshiki-san Wants to Know Love | https://anilist.co/anime/200578 | January 07 at 12:30 |
+| Komadori Mofmof Parade | Komadori Mofmof Parade | https://anilist.co/anime/215695 | January 09 at 22:00 |
 | MARRIAGETOXIN 2nd Season | MARRIAGETOXIN Season 2 | https://anilist.co/anime/213752 | January 05 at 14:00 |
 | MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen | MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc | https://anilist.co/anime/177704 | January 09 at 15:00 |
 | MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | https://anilist.co/anime/195448 | December 31 at 12:00 |
@@ -195,7 +196,9 @@ These shows have episodes scheduled to air in the near future but are not alread
 | ONE PIECE | ONE PIECE | https://anilist.co/anime/21 | January 03 at 15:16 |
 | One Punch Man 3 Part 2 | One Punch Man Season 3 Part 2 | https://anilist.co/anime/204747 | January 09 at 14:00 |
 | Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku | Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP! | https://anilist.co/anime/183960 | January 07 at 15:30 |
+| PUI PUI Molcar SPECIAL: Special Cake wa Doko? | PUI PUI Molcar SPECIAL: Special Cake wa Doko? | https://anilist.co/anime/214973 | January 09 at 22:00 |
 | Pen to Wappa to Jijitsukon | Pen to Wappa to Jijitsukon | https://anilist.co/anime/211070 | January 09 at 16:00 |
+| Pero Pero★Sparkles | Pero Pero★Sparkles | https://anilist.co/anime/219505 | January 09 at 22:00 |
 | Shin Oishinbo | Shin Oishinbo | https://anilist.co/anime/217008 | January 01 at 17:00 |
 | Shin Samurai-den YAIBA 2 | Shin Samurai-den YAIBA 2 | https://anilist.co/anime/199337 | January 09 at 08:30 |
 | Xing Men | Star Gate | https://anilist.co/anime/168102 | December 31 at 02:00 |
