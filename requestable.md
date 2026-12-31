@@ -106,6 +106,7 @@ These shows have had episodes air already, but no thread was created because the
 | Kanojo no Tomodachi | My Girlfriend's Friend | https://anilist.co/anime/211877 | Episode 12 |
 | Kanojo no Tomodachi Mini Anime Gekijou | My Girlfriend's Friend Mini Anime | https://anilist.co/anime/217782 | Episode 12 |
 | Nezumi-kun no Chokki (TV) 2nd Season | Nezumi-kun no Chokki (TV) 2nd Season | https://anilist.co/anime/214968 | Episode 12 |
+| Norman the Snowman: Kodomo-tachi no Hitotsuboshi | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | https://anilist.co/anime/205289 | Episode 1 |
 | Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu | Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls! | https://anilist.co/anime/206774 | Episode 8 |
 | Onegai AiPri | Onegai AiPri | https://anilist.co/anime/206523 | Episode 39 |
 | PSYЯEN | PSYREN | https://anilist.co/anime/204011 | Episode 10 |
@@ -198,7 +199,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | https://anilist.co/anime/220422 | January 07 at 12:55 |
 | Isekai Tensei Soudouki | Multi-mind Mayhem | https://anilist.co/anime/209221 | January 06 at 13:00 |
 | Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | My Sword Saint Master Is Too Cute to Live With! | https://anilist.co/anime/206798 | January 03 at 16:05 |
-| Norman the Snowman: Kodomo-tachi no Hitotsuboshi | Norman the Snowman: Kodomo-tachi no Hitotsuboshi | https://anilist.co/anime/205289 | December 31 at 15:00 |
 | ONE PIECE | ONE PIECE | https://anilist.co/anime/21 | January 03 at 15:16 |
 | One Punch Man 3 Part 2 | One Punch Man Season 3 Part 2 | https://anilist.co/anime/204747 | January 09 at 14:00 |
 | Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku | Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP! | https://anilist.co/anime/183960 | January 07 at 15:30 |
