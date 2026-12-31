@@ -142,6 +142,7 @@ These shows have had episodes air already, but no thread was created because the
 | Tantei wa Mou, Shindeiru. Season 2 | The Detective Is Already Dead Season 2 | https://anilist.co/anime/152677 | Episode 13 |
 | Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru | The Exiled Heavy Knight Knows How to Game the System | https://anilist.co/anime/180136 | Episode 26 |
 | Diyi Xulie 2 | The First Order 2 | https://anilist.co/anime/206283 | Episode 3 |
+| Sudachi no Maoujou | The Fledgling Demon Lord's Starter Shop | https://anilist.co/anime/213497 | Episode 1 |
 | Da Xia Shou Mu Ren | The Guardian of Daxia | https://anilist.co/anime/214974 | Episode 30 |
 | Hyouken no Majutsushi ga Sekai wo Suberu II | The Iceblade Sorcerer Shall Rule the World II | https://anilist.co/anime/212503 | Episode 12 |
 | Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? | The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life | https://anilist.co/anime/207329 | Episode 9 |
@@ -183,6 +184,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | Gacha Girl Corps | https://anilist.co/anime/194030 | January 07 at 12:25 |
 | Haru to Gen: 70-sai, Hajimete Kosodate | Haru to Gen: 70-sai, Hajimete Kosodate | https://anilist.co/anime/216858 | January 04 at 12:56 |
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
+| Kaze wo Tsugumono | Inherit the Winds | https://anilist.co/anime/198728 | January 10 at 14:30 |
 | Isekai Douraku ni Akitara | Isekai Douraku ni Akitara | https://anilist.co/anime/219866 | January 07 at 15:00 |
 | Isshiki-san wa Koi wo Shiritai. | Isshiki-san Wants to Know Love | https://anilist.co/anime/200578 | January 07 at 12:30 |
 | Josemaru | Josemaru | https://anilist.co/anime/220004 | January 10 at 01:00 |
@@ -210,7 +212,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Arafou Kenja no Isekai Seikatsu Nikki | The Diary of a Middle-Aged Sage's Carefree Life in Another World | https://anilist.co/anime/211258 | January 04 at 12:30 |
 | Yuukyuu no Gusha Asley no, Kenja no Susume | The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure | https://anilist.co/anime/207328 | January 09 at 13:00 |
 | Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu | The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me | https://anilist.co/anime/207782 | January 01 at 13:30 |
-| Sudachi no Maoujou | The Fledgling Demon Lord's Starter Shop | https://anilist.co/anime/213497 | December 31 at 14:30 |
 | Toratsugumi: Tsugumi Project | Toratsugumi: Tsugumi Project | https://anilist.co/anime/214055 | January 07 at 14:30 |
 | Wanpaku! Touken Ranbu | Wanpaku! Touken Ranbu | https://anilist.co/anime/173334 | January 06 at 00:54 |
 | Mairimashita! Iruma-kun: if Episode of Mafia | Welcome to Demon School! Iruma-kun: IruMafia Edition | https://anilist.co/anime/207251 | January 04 at 14:00 |
