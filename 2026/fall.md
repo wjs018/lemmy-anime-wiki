@@ -211,6 +211,13 @@ Episode|Link
 12|[Link](https://ani.social/post/41083561)
 {.dense}
 
+## MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre
+
+Episode|Link
+:-:|:-:
+1|[Link](https://ani.social/post/41472822)
+{.dense}
+
 ## Magic Knight Rayearth (2026)
 
 Episode|Link
