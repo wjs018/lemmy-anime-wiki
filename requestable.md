@@ -182,6 +182,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
 | Isekai Douraku ni Akitara | Isekai Douraku ni Akitara | https://anilist.co/anime/219866 | January 07 at 15:00 |
 | Isshiki-san wa Koi wo Shiritai. | Isshiki-san Wants to Know Love | https://anilist.co/anime/200578 | January 07 at 12:30 |
+| Josemaru | Josemaru | https://anilist.co/anime/220004 | January 10 at 01:00 |
 | Komadori Mofmof Parade | Komadori Mofmof Parade | https://anilist.co/anime/215695 | January 09 at 22:00 |
 | MARRIAGETOXIN 2nd Season | MARRIAGETOXIN Season 2 | https://anilist.co/anime/213752 | January 05 at 14:00 |
 | MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen | MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc | https://anilist.co/anime/177704 | January 09 at 15:00 |
