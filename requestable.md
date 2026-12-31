@@ -95,6 +95,7 @@ These shows have had episodes air already, but no thread was created because the
 | Odekake Kozame Season 2 | Little Shark's Day Out Season 2 | https://anilist.co/anime/204269 | Episode 38 |
 | Luo Xiaohei Zhan Ji: Xue Qian Pian | Luo Xiaohei Zhan Ji: Xue Qian Pian | https://anilist.co/anime/206244 | Episode 6 |
 | Mahou Shoujo Ikusei Keikaku: restart | MAGICAL GIRL RAISING PROJECT restart | https://anilist.co/anime/160803 | Episode 12 |
+| MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | https://anilist.co/anime/195448 | Episode 1 |
 | Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu | Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest! | https://anilist.co/anime/202250 | Episode 12 |
 | Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru | Magical Explorer | https://anilist.co/anime/169581 | Episode 13 |
 | Mahou no Shimai LuluttoLilly Part 2 | Magical Sisters LuluttoLilly Part 2 | https://anilist.co/anime/209032 | Episode 12 |
@@ -187,7 +188,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Komadori Mofmof Parade | Komadori Mofmof Parade | https://anilist.co/anime/215695 | January 09 at 22:00 |
 | MARRIAGETOXIN 2nd Season | MARRIAGETOXIN Season 2 | https://anilist.co/anime/213752 | January 05 at 14:00 |
 | MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen | MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc | https://anilist.co/anime/177704 | January 09 at 15:00 |
-| MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | https://anilist.co/anime/195448 | December 31 at 12:00 |
 | MURCIÉLAGO | MURCIÉLAGO | https://anilist.co/anime/213877 | January 09 at 13:30 |
 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season | Medaka Kuroiwa is Impervious to My Charms Season 2 | https://anilist.co/anime/188892 | January 05 at 15:00 |
 | Mera×Death: Shinigami to Boku no Ijou na Koi | Mera×Death: Shinigami to Boku no Ijou na Koi | https://anilist.co/anime/217433 | January 05 at 13:00 |
