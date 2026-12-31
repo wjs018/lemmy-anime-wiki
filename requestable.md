@@ -191,6 +191,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | MURCIÉLAGO | MURCIÉLAGO | https://anilist.co/anime/213877 | January 09 at 13:30 |
 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season | Medaka Kuroiwa is Impervious to My Charms Season 2 | https://anilist.co/anime/188892 | January 05 at 15:00 |
 | Mera×Death: Shinigami to Boku no Ijou na Koi | Mera×Death: Shinigami to Boku no Ijou na Koi | https://anilist.co/anime/217433 | January 05 at 13:00 |
+| Kaketa Tsuki no Mercedes | Mercedes and the Waning Moon | https://anilist.co/anime/197095 | January 10 at 07:30 |
 | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | https://anilist.co/anime/220422 | January 07 at 12:55 |
 | Isekai Tensei Soudouki | Multi-mind Mayhem | https://anilist.co/anime/209221 | January 06 at 13:00 |
 | Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | My Sword Saint Master Is Too Cute to Live With! | https://anilist.co/anime/206798 | January 03 at 16:05 |
