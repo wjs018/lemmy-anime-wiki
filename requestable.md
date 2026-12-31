@@ -198,6 +198,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta | https://anilist.co/anime/220422 | January 07 at 12:55 |
 | Isekai Tensei Soudouki | Multi-mind Mayhem | https://anilist.co/anime/209221 | January 06 at 13:00 |
 | Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | My Sword Saint Master Is Too Cute to Live With! | https://anilist.co/anime/206798 | January 03 at 16:05 |
+| Nabe ni Dangan wo Ukenagara | Nabe ni Dangan wo Ukenagara | https://anilist.co/anime/213498 | January 10 at 16:29 |
 | ONE PIECE | ONE PIECE | https://anilist.co/anime/21 | January 03 at 15:16 |
 | One Punch Man 3 Part 2 | One Punch Man Season 3 Part 2 | https://anilist.co/anime/204747 | January 09 at 14:00 |
 | Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku | Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP! | https://anilist.co/anime/183960 | January 07 at 15:30 |
