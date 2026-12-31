@@ -25,6 +25,7 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 | Hirayasumi | Hirayasumi | https://anilist.co/anime/196333 |  |
 | Historié | Historié | https://anilist.co/anime/205130 |  |
 | Love Live! Hasunosora Jogakuin School Idol Club | Love Live! Hasunosora Jogakuin School Idol Club | https://anilist.co/anime/210157 |  |
+| MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | https://anilist.co/anime/195448 | [Link](https://ani.social/post/41472822) |
 | Magic Knight Rayearth (2026) | Magic Knight Rayearth (2026) | https://anilist.co/anime/178868 | [Link](https://ani.social/post/40823951) |
 | Kyouran Reijou Nia Liston | Nia Liston: The Merciless Maiden | https://anilist.co/anime/206949 | [Link](https://ani.social/post/41083561) |
 | Kakunaru Ue wa | Now That We Draw | https://anilist.co/anime/202564 |  |
@@ -95,7 +96,6 @@ These shows have had episodes air already, but no thread was created because the
 | Odekake Kozame Season 2 | Little Shark's Day Out Season 2 | https://anilist.co/anime/204269 | Episode 38 |
 | Luo Xiaohei Zhan Ji: Xue Qian Pian | Luo Xiaohei Zhan Ji: Xue Qian Pian | https://anilist.co/anime/206244 | Episode 6 |
 | Mahou Shoujo Ikusei Keikaku: restart | MAGICAL GIRL RAISING PROJECT restart | https://anilist.co/anime/160803 | Episode 12 |
-| MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | MONOGATARI Series: OFF and MONSTER Season - Wazamonogatari: Karen Ogre | https://anilist.co/anime/195448 | Episode 1 |
 | Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu | Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest! | https://anilist.co/anime/202250 | Episode 12 |
 | Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru | Magical Explorer | https://anilist.co/anime/169581 | Episode 13 |
 | Mahou no Shimai LuluttoLilly Part 2 | Magical Sisters LuluttoLilly Part 2 | https://anilist.co/anime/209032 | Episode 12 |
