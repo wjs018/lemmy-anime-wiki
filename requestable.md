@@ -176,6 +176,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Aoharu Once More | Aoharu Once More | https://anilist.co/anime/216404 | January 07 at 17:00 |
 | Jirai nan desu ka? Chihara-san | Are You a Jirai Girl, Chihara-san? | https://anilist.co/anime/204579 | January 07 at 15:26 |
 | Atashinchi NEXT 3 | Atashinchi NEXT 3 | https://anilist.co/anime/219924 | January 01 at 09:00 |
+| Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu | Because I, the True Saint, was Banished, that Country is Done For! | https://anilist.co/anime/214461 | January 10 at 14:00 |
 | Hagure Idol: Jigoku-hen | Booty Royale: Never Go Down Without a Fight! | https://anilist.co/anime/219621 | January 03 at 16:05 |
 | Cardfight!! Vanguard Veil Lift | Cardfight!! Vanguard Veil Lift | https://anilist.co/anime/214537 | January 08 at 23:00 |
 | Charisma | Charisma | https://anilist.co/anime/203116 | January 07 at 14:56 |
