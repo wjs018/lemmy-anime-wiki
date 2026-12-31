@@ -202,6 +202,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | PUI PUI Molcar SPECIAL: Special Cake wa Doko? | PUI PUI Molcar SPECIAL: Special Cake wa Doko? | https://anilist.co/anime/214973 | January 09 at 22:00 |
 | Pen to Wappa to Jijitsukon | Pen to Wappa to Jijitsukon | https://anilist.co/anime/211070 | January 09 at 16:00 |
 | Pero Pero★Sparkles | Pero Pero★Sparkles | https://anilist.co/anime/219505 | January 09 at 22:00 |
+| Ramen Aka Neko: Sono ni | Ramen Aka Neko: Sono ni | https://anilist.co/anime/185699 | January 10 at 08:30 |
 | Shin Oishinbo | Shin Oishinbo | https://anilist.co/anime/217008 | January 01 at 17:00 |
 | Shin Samurai-den YAIBA 2 | Shin Samurai-den YAIBA 2 | https://anilist.co/anime/199337 | January 09 at 08:30 |
 | Matsurika Kanriden | Tales of Matsurika: The Girl Who Never Forgets | https://anilist.co/anime/199590 | January 05 at 14:00 |
