@@ -144,6 +144,7 @@ These shows have had episodes air already, but no thread was created because the
 | Shiotaiou no Satou-san ga Ore ni dake Amai | The Cold Sato-san is Only Sweet to Me | https://anilist.co/anime/209502 | Episode 12 |
 | Tantei wa Mou, Shindeiru. Season 2 | The Detective Is Already Dead Season 2 | https://anilist.co/anime/152677 | Episode 13 |
 | Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru | The Exiled Heavy Knight Knows How to Game the System | https://anilist.co/anime/180136 | Episode 26 |
+| Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu | The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me | https://anilist.co/anime/207782 | Episode 1 |
 | Diyi Xulie 2 | The First Order 2 | https://anilist.co/anime/206283 | Episode 3 |
 | Sudachi no Maoujou | The Fledgling Demon Lord's Starter Shop | https://anilist.co/anime/213497 | Episode 1 |
 | Da Xia Shou Mu Ren | The Guardian of Daxia | https://anilist.co/anime/214974 | Episode 30 |
@@ -211,7 +212,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Matsurika Kanriden | Tales of Matsurika: The Girl Who Never Forgets | https://anilist.co/anime/199590 | January 05 at 14:00 |
 | Arafou Kenja no Isekai Seikatsu Nikki | The Diary of a Middle-Aged Sage's Carefree Life in Another World | https://anilist.co/anime/211258 | January 04 at 12:30 |
 | Yuukyuu no Gusha Asley no, Kenja no Susume | The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure | https://anilist.co/anime/207328 | January 09 at 13:00 |
-| Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu | The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me | https://anilist.co/anime/207782 | January 01 at 13:30 |
 | Toratsugumi: Tsugumi Project | Toratsugumi: Tsugumi Project | https://anilist.co/anime/214055 | January 07 at 14:30 |
 | Wanpaku! Touken Ranbu | Wanpaku! Touken Ranbu | https://anilist.co/anime/173334 | January 06 at 00:54 |
 | Mairimashita! Iruma-kun: if Episode of Mafia | Welcome to Demon School! Iruma-kun: IruMafia Edition | https://anilist.co/anime/207251 | January 04 at 14:00 |
