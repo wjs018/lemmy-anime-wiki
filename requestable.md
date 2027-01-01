@@ -59,6 +59,7 @@ These shows have had episodes air already, but no thread was created because the
 | Diamond no Ace act II: Second Season Part 2 | Ace of the Diamond act II -Second Season- | https://anilist.co/anime/213658 | Episode 12 |
 | Aoashi 2nd Season | Aoashi Season 2 | https://anilist.co/anime/191788 | Episode 13 |
 | Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season | As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | https://anilist.co/anime/185756 | Episode 12 |
+| Atashinchi NEXT 3 | Atashinchi NEXT 3 | https://anilist.co/anime/219924 | Episode 1 |
 | BEYBLADE X | BEYBLADE X | https://anilist.co/anime/165159 | Episode 146 |
 | Battle Spirits [Re] Zekkai no Kuu | Battle Spirits [Re] Zekkai No Ku | https://anilist.co/anime/187990 | Episode 12 |
 | Datte Boku wa | Because I Am... | https://anilist.co/anime/220813 | Episode 1 |
@@ -176,7 +177,6 @@ These shows have episodes scheduled to air in the near future but are not alread
 | ARCANADEA | ARCANADEA | https://anilist.co/anime/185697 | January 09 at 16:30 |
 | Aoharu Once More | Aoharu Once More | https://anilist.co/anime/216404 | January 07 at 17:00 |
 | Jirai nan desu ka? Chihara-san | Are You a Jirai Girl, Chihara-san? | https://anilist.co/anime/204579 | January 07 at 15:26 |
-| Atashinchi NEXT 3 | Atashinchi NEXT 3 | https://anilist.co/anime/219924 | January 01 at 09:00 |
 | Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu | Because I, the True Saint, was Banished, that Country is Done For! | https://anilist.co/anime/214461 | January 10 at 14:00 |
 | Hagure Idol: Jigoku-hen | Booty Royale: Never Go Down Without a Fight! | https://anilist.co/anime/219621 | January 03 at 16:05 |
 | Cardfight!! Vanguard Veil Lift | Cardfight!! Vanguard Veil Lift | https://anilist.co/anime/214537 | January 08 at 23:00 |
