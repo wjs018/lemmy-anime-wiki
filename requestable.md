@@ -166,6 +166,7 @@ These shows have had episodes air already, but no thread was created because the
 | Yuusanchi! from Yuuhachi | YU-SANCHi! from YU-HACHi | https://anilist.co/anime/214593 | Episode 24 |
 | Yi Nian Yongheng 4 | Yi Nian Yongheng 4 | https://anilist.co/anime/199409 | Episode 26 |
 | Yuruyuru Zukan | Yuruyuru Zukan | https://anilist.co/anime/213298 | Episode 13 |
+| Zombie no Afureta Sekai de Ore dake ga Osowarenai | Zombie no Afureta Sekai de Ore dake ga Osowarenai | https://anilist.co/anime/174427 | Episode 1 |
 | mofusand | mofusand | https://anilist.co/anime/204656 | Episode 53 |
 {.dense}
 
@@ -217,5 +218,4 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Mairimashita! Iruma-kun: if Episode of Mafia | Welcome to Demon School! Iruma-kun: IruMafia Edition | https://anilist.co/anime/207251 | January 04 at 14:00 |
 | Kizuguchi to Houtai | Wound and Bandage | https://anilist.co/anime/214049 | January 09 at 17:00 |
 | Ore to Yuu-nii! | Yu-ni and Me! | https://anilist.co/anime/188546 | January 10 at 13:00 |
-| Zombie no Afureta Sekai de Ore dake ga Osowarenai | Zombie no Afureta Sekai de Ore dake ga Osowarenai | https://anilist.co/anime/174427 | January 01 at 16:00 |
 {.dense}
