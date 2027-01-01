@@ -212,7 +212,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Shin Samurai-den YAIBA 2 | Shin Samurai-den YAIBA 2 | https://anilist.co/anime/199337 | January 09 at 08:30 |
 | Matsurika Kanriden | Tales of Matsurika: The Girl Who Never Forgets | https://anilist.co/anime/199590 | January 05 at 14:00 |
 | Arafou Kenja no Isekai Seikatsu Nikki | The Diary of a Middle-Aged Sage's Carefree Life in Another World | https://anilist.co/anime/211258 | January 04 at 12:30 |
-| Yuukyuu no Gusha Asley no, Kenja no Susume | The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure | https://anilist.co/anime/207328 | January 09 at 13:00 |
+| Yuukyuu no Gusha Asley no, Kenja no Susume | The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure | https://anilist.co/anime/207328 | January 03 at 13:00 |
 | Toratsugumi: Tsugumi Project | Toratsugumi: Tsugumi Project | https://anilist.co/anime/214055 | January 07 at 14:30 |
 | Wanpaku! Touken Ranbu | Wanpaku! Touken Ranbu | https://anilist.co/anime/173334 | January 06 at 00:54 |
 | Mairimashita! Iruma-kun: if Episode of Mafia | Welcome to Demon School! Iruma-kun: IruMafia Edition | https://anilist.co/anime/207251 | January 04 at 14:00 |
