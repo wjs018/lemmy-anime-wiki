@@ -71,7 +71,7 @@ These shows have had episodes air already, but no thread was created because the
 | DARK MACHINE: The Animation | DARK MACHINE THE ANIMATION | https://anilist.co/anime/179876 | Episode 11 |
 | Juuou Mujin Dandivine | Dandivine | https://anilist.co/anime/213068 | Episode 12 |
 | Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1225 |
-| Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 9 |
+| Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 10 |
 | Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw | https://anilist.co/anime/202282 | Episode 2 |
 | Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 947 |
 | Dragon Ball Super: Beerus | Dragon Ball Super: Beerus | https://anilist.co/anime/206814 | Episode 12 |
