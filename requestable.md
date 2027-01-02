@@ -36,7 +36,7 @@ These shows are being tracked and are currently enabled in rikka's database. Thi
 | Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season | Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 | https://anilist.co/anime/181951 |  |
 | Spirit Circle | Spirit Circle | https://anilist.co/anime/219548 | [Link](https://ani.social/post/41293408) |
 | THE ONE PIECE | THE ONE PIECE | https://anilist.co/anime/171630 |  |
-| Neko to Ryuu 2nd Season | The Cat and the Dragon Season 2 | https://anilist.co/anime/217011 |  |
+| Neko to Ryuu 2nd Season | The Cat and the Dragon Season 2 | https://anilist.co/anime/217011 | [Link](https://ani.social/post/41554936) |
 | The Fable 2nd Season | The Fable Season 2 | https://anilist.co/anime/210199 |  |
 | Ki ni Natteru Hito ga Otoko ja Nakatta | The Guy She Was Interested In Wasn't a Guy At All | https://anilist.co/anime/186822 |  |
 | Himekishi-sama no Himo | The Kept Man of the Princess Knight | https://anilist.co/anime/186741 |  |
