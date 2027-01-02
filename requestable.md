@@ -186,6 +186,7 @@ These shows have episodes scheduled to air in the near future but are not alread
 | Charisma | Charisma | https://anilist.co/anime/203116 | January 07 at 14:56 |
 | Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | Gacha Girl Corps | https://anilist.co/anime/194030 | January 07 at 12:25 |
 | Haru to Gen: 70-sai, Hajimete Kosodate | Haru to Gen: 70-sai, Hajimete Kosodate | https://anilist.co/anime/216858 | January 04 at 12:56 |
+| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season | I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season | https://anilist.co/anime/209980 | January 12 at 15:30 |
 | Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru | I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now | https://anilist.co/anime/205430 | January 04 at 15:00 |
 | Kaze wo Tsugumono | Inherit the Winds | https://anilist.co/anime/198728 | January 10 at 14:30 |
 | Isekai Douraku ni Akitara | Isekai Douraku ni Akitara | https://anilist.co/anime/219866 | January 07 at 15:00 |
