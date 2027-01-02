@@ -132,7 +132,7 @@ These shows have had episodes air already, but no thread was created because the
 | Shin Oishinbo | Shin Oishinbo | https://anilist.co/anime/217008 | Episode 1 |
 | Sirotan | Sirotan | https://anilist.co/anime/209709 | Episode 12 |
 | Tensei Goblin Dakedo Shitsumon Aru? | So What's Wrong with Getting Reborn as a Goblin? | https://anilist.co/anime/209219 | Episode 12 |
-| Douluo Dalu 2: Jueshi Tangmen | Soul Land 2: The Peerless Tang Clan | https://anilist.co/anime/137683 | Episode 185 |
+| Douluo Dalu 2: Jueshi Tangmen | Soul Land 2: The Peerless Tang Clan | https://anilist.co/anime/137683 | Episode 186 |
 | Meitantei Precure! | Star Detective Precure! | https://anilist.co/anime/202957 | Episode 47 |
 | Xing Men | Star Gate | https://anilist.co/anime/168102 | Episode 1 |
 | Gensou Suikoden | Suikoden | https://anilist.co/anime/187316 | Episode 12 |
