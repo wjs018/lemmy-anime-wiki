@@ -73,7 +73,7 @@ These shows have had episodes air already, but no thread was created because the
 | Meitantei Conan | Detective Conan | https://anilist.co/anime/235 | Episode 1225 |
 | Demons' Crest | Devils' Crest | https://anilist.co/anime/203275 | Episode 10 |
 | Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW | Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw | https://anilist.co/anime/202282 | Episode 2 |
-| Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 947 |
+| Doraemon (2005) | Doraemon (2005) | https://anilist.co/anime/8687 | Episode 948 |
 | Dragon Ball Super: Beerus | Dragon Ball Super: Beerus | https://anilist.co/anime/206814 | Episode 12 |
 | Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta | Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | https://anilist.co/anime/200455 | Episode 12 |
 | Fanren Xiu Xian Zhuan Di Wu Ji | Fanren Xiu Xian Zhuan Di Wu Ji | https://anilist.co/anime/202851 | Episode 31 |
